@@ -1,0 +1,156 @@
+<!-- Contact and Demo Page -->
+<section class="contact-section section-padding" style="min-height: 80vh; display: flex; align-items: center;">
+    <div class="container grid-2-col items-center">
+        <div class="contact-info reveal">
+            <span class="badge badge-accent">Demo & Cotizaciones</span>
+            <h2>Impulse la transformación digital de su hospital</h2>
+            <p>
+                Rellene el formulario para agendar una videollamada demostrativa sin compromiso y obtener una propuesta económica adaptada al número de camas y necesidades específicas de su clínica.
+            </p>
+            
+            <div class="contact-bullets">
+                <div class="c-bullet">
+                    <i class="fa-solid fa-check-double text-green"></i>
+                    <span>Presentación personalizada del expediente y módulo administrativo.</span>
+                </div>
+                <div class="c-bullet">
+                    <i class="fa-solid fa-check-double text-green"></i>
+                    <span>Diagnóstico de licenciamiento según número de camas y perfiles.</span>
+                </div>
+                <div class="c-bullet">
+                    <i class="fa-solid fa-check-double text-green"></i>
+                    <span>Resolución de dudas técnicas con un arquitecto de software de salud.</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lead Form Card -->
+        <div class="contact-form-container reveal">
+            <div class="form-card">
+                <h3>Solicitar Demostración</h3>
+                <p>Nuestros asesores se contactarán en menos de 2 horas hábiles.</p>
+                
+                <form id="leadForm" novalidate>
+                    <!-- Hidden field to specify action origin -->
+                    <input type="hidden" name="tipo_solicitud" id="tipoSolicitud" value="demostracion">
+
+                    <div class="form-grid">
+                        <!-- Nombre -->
+                        <div class="form-group">
+                            <label for="nombre">Nombre Completo *</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" id="nombre" name="nombre" placeholder="Ej: Dr. Juan Pérez" required>
+                            </div>
+                            <span class="error-msg" id="err-nombre"></span>
+                        </div>
+
+                        <!-- Empresa -->
+                        <div class="form-group">
+                            <label for="empresa">Clínica u Hospital *</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-hospital"></i>
+                                <input type="text" id="empresa" name="empresa" placeholder="Ej: Hospital de Especialidades Médicas" required>
+                            </div>
+                            <span class="error-msg" id="err-empresa"></span>
+                        </div>
+
+                        <!-- Cargo -->
+                        <div class="form-group">
+                            <label for="cargo">Su Cargo *</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user-doctor"></i>
+                                <input type="text" id="cargo" name="cargo" placeholder="Ej: Director Médico / Administrador" required>
+                            </div>
+                            <span class="error-msg" id="err-cargo"></span>
+                        </div>
+
+                        <!-- Ciudad -->
+                        <div class="form-group">
+                            <label for="ciudad">Ciudad y Estado *</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <input type="text" id="ciudad" name="ciudad" placeholder="Ej: Querétaro, Qro." required>
+                            </div>
+                            <span class="error-msg" id="err-ciudad"></span>
+                        </div>
+
+                        <!-- Telefono -->
+                        <div class="form-group">
+                            <label for="telefono">Teléfono de Contacto *</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-phone"></i>
+                                <input type="tel" id="telefono" name="telefono" placeholder="Ej: 5512345678" required>
+                            </div>
+                            <span class="error-msg" id="err-telefono"></span>
+                        </div>
+
+                        <!-- Correo -->
+                        <div class="form-group">
+                            <label for="correo">Correo Electrónico *</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-envelope"></i>
+                                <input type="email" id="correo" name="correo" placeholder="Ej: jperez@hospital.com" required>
+                            </div>
+                            <span class="error-msg" id="err-correo"></span>
+                        </div>
+
+                        <!-- Camas -->
+                        <div class="form-group full-width">
+                            <label for="camas">Número de Camas Censables *</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-bed"></i>
+                                <input type="number" id="camas" name="camas" placeholder="Ingrese número de camas (Ej. 10)" min="0" required>
+                            </div>
+                            <span class="error-msg" id="err-camas"></span>
+                        </div>
+
+                        <!-- Mensaje -->
+                        <div class="form-group full-width">
+                            <label for="mensaje">¿En qué podemos ayudarle? *</label>
+                            <div class="input-wrapper text-area-wrapper">
+                                <i class="fa-solid fa-message"></i>
+                                <textarea id="mensaje" name="mensaje" placeholder="Cuéntenos sobre sus necesidades de software..." rows="4" required></textarea>
+                            </div>
+                            <span class="error-msg" id="err-mensaje"></span>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <span>Solicitar Demostración</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Direct Contact Details -->
+<section class="section-padding bg-light text-center">
+    <div class="container max-w-800">
+        <span class="section-badge badge-accent">Atención Inmediata</span>
+        <h2>Contacto Telefónico y Corporativo</h2>
+        <p class="section-subtitle">Comuníquese directamente con nuestras oficinas centrales de ventas y soporte técnico.</p>
+        
+        <div class="grid-3-col benefits-grid" style="margin-top: 40px;">
+            <div class="benefit-card reveal">
+                <div class="benefit-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                <h3>Línea Telefónica</h3>
+                <p><a href="tel:+525551234567" style="color: inherit; text-decoration: none; font-weight: 600;">(55) 5123-4567</a></p>
+            </div>
+            
+            <div class="benefit-card reveal">
+                <div class="benefit-icon"><i class="fa-solid fa-envelope"></i></div>
+                <h3>Ventas</h3>
+                <p><a href="mailto:ventas@histomedic.com" style="color: inherit; text-decoration: none; font-weight: 600;">ventas@histomedic.com</a></p>
+            </div>
+            
+            <div class="benefit-card reveal">
+                <div class="benefit-icon"><i class="fa-solid fa-envelope"></i></div>
+                <h3>Soporte Técnico</h3>
+                <p><a href="mailto:info@histomedic.com" style="color: inherit; text-decoration: none; font-weight: 600;">info@histomedic.com</a></p>
+            </div>
+        </div>
+    </div>
+</section>
