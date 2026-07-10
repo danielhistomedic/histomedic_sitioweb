@@ -6,6 +6,13 @@
     <meta name="description" content="<?php echo htmlspecialchars($metaDescription ?? 'HistoMedic - Sistema Integral de Gestión Hospitalaria'); ?>">
     <title><?php echo htmlspecialchars($title ?? 'HistoMedic'); ?></title>
     
+    <!-- Favicons -->
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="icon" href="public/images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="public/images/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="public/images/favicon-16x16.png" type="image/png" sizes="16x16">
+    <link rel="apple-touch-icon" href="public/images/apple-touch-icon.png" sizes="180x180">
+
     <!-- Google Fonts: Poppins (Porto Medical Theme font) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -75,7 +82,8 @@
     <div class="top-bar">
         <div class="container top-bar-content">
             <span class="top-info"><i class="fa-solid fa-location-dot"></i> Pachuca de Soto, Hidalgo.</span>
-            <span class="top-info"><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/527714145162?text=Hola,%20me%20interesa%20obtener%20información%20sobre%20HistoMedic." target="_blank">+52 771 414 5162</a></span>
+            <span class="top-badge"><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/527714145162?text=Hola,%20me%20interesa%20obtener%20información%20sobre%20HistoMedic." target="_blank">+52 771 414 5162</a></span>
+            <span class="top-badge"><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/527717091804?text=Hola,%20me%20interesa%20obtener%20información%20sobre%20HistoMedic." target="_blank">+52 771 709 1804</a></span>
             <span class="top-info"><i class="fa-regular fa-envelope"></i> <a href="mailto:contacto@histomedic.mx">contacto@histomedic.mx</a></span>
             <span class="top-badge"><i class="fa-solid fa-shield-halved"></i> NOM-012-SSA3-2012</span>
         </div>
@@ -110,7 +118,7 @@
             <!-- Header Action Buttons -->
             <div class="header-ctas">
                 <a href="index.php?route=contacto" class="btn btn-outline">Agendar Demostración</a>
-                <a href="index.php?route=contacto" class="btn btn-primary">Precios</a>
+                <a href="index.php?route=planes" class="btn btn-primary">Precios</a>
             </div>
         </div>
     </header>

@@ -22,7 +22,7 @@
                 <i class="fa-solid fa-users"></i> Recursos Humanos
             </button> -->
             <button class="tab-btn" data-target="inventarios">
-                <i class="fa-solid fa-boxes-stacked"></i> Inventarios
+                <i class="fa-solid fa-boxes-stacked"></i> Control de Almacén
             </button>
             <button class="tab-btn" data-target="servicios">
                 <i class="fa-solid fa-flask-vial"></i> Servicios
@@ -38,13 +38,8 @@
                         <h3>Gestión Clínica Centrada en el Paciente</h3>
                         <p>Diseñada para facilitar el trabajo médico y enfermería cumpliendo estrictamente con los expedientes digitales.</p>
                         <ul class="module-bullets">
-                              <li><i class="fa-solid fa-check"></i> <span><strong>Trazabilidad:</strong> La trazabilidad de notas médicas permite mantener un registro completo, seguro y auditable de todas las acciones realizadas sobre el expediente clínico electrónico, garantizando la integridad, confidencialidad y seguimiento histórico de la información médica del paciente.
-<br><br>
-Cada nota médica conserva evidencia detallada de su ciclo de vida, incluyendo usuario responsable, fecha y hora de creación, modificaciones realizadas, autorizaciones, actualizaciones y consultas efectuadas, permitiendo conocer quién generó, revisó o modificó la información en cualquier momento.
-<br><br>
-Este mecanismo asegura que las notas clínicas mantengan un historial inalterable de cambios, facilitando auditorías internas, cumplimiento normativo y la correcta continuidad de la atención médica. </span></li>
+                              
                          
-                            <li><i class="fa-solid fa-check"></i> <span><strong>Cumplimiento Normativo:</strong> Diseñado para apoyar el cumplimiento de la NOM-004-SSA3-2012 del Expediente Clínico, promoviendo el registro estructurado de la información médica, la trazabilidad de la atención, la integridad documental y la disponibilidad de la información clínica para fines asistenciales, administrativos y médico-legales.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Expediente Clínico Electrónico:</strong> Gestión integral del expediente clínico electrónico con historial médico unificado del paciente, disponible para consulta, impresión y exportación, garantizando la trazabilidad de la información y el cumplimiento de los requisitos médico-legales.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Consulta Externa:</strong> Administración de consultas médicas con registro estructurado de historia clínica, notas de evolución, diagnósticos, tratamientos, recetas y seguimiento del paciente, conforme a la NOM-004-SSA3-2012 para consulta general y de especialidad.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Urgencias:</strong> Control integral de la atención de urgencias mediante registro de triage, notas médicas, evolución clínica, procedimientos, diagnósticos y egreso del paciente, alineado con la NOM-004-SSA3-2012.</span></li>
@@ -53,18 +48,28 @@ Este mecanismo asegura que las notas clínicas mantengan un historial inalterabl
                             <li><i class="fa-solid fa-check"></i> <span><strong>Recetas, Consentimientos y Solicitudes de Laboratorio e Imagen:</strong> Generación de recetas médicas, órdenes e indicaciones, así como administración de consentimientos informados con firmas digitalizadas para hospitalización, procedimientos quirúrgicos, anestesia, transfusiones y otros formatos institucionales. Solictudes de Laboratorio Clinico, Rayos X, Tomografía, Ultrasonido, Resonancia Magnética, etc.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Especialidades Médicas:</strong> Plataforma adaptable a múltiples especialidades con formatos clínicos específicos para:
 
-Medicina General, 
-Pediatría, 
-Ginecología y Obstetricia,
-Cirugía General y Especialidades Quirúrgicas,
-Urología,
-Medicina Interna,
-Anestesiología,
-Psicología,
-Terapia Física y Rehabilitación,
-Odontología,
-Alergología y
-Nutrición </span></li>
+                                Medicina General, 
+                                Pediatría, 
+                                Ginecología y Obstetricia,
+                                Cirugía General y Especialidades Quirúrgicas,
+                                Urología,
+                                Medicina Interna,
+                                Anestesiología,
+                                Psicología,
+                                Terapia Física y Rehabilitación,
+                                Odontología,
+                                Alergología y
+                                Nutrición </span></li>
+
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Cumplimiento Normativo:</strong> Diseñado para apoyar el cumplimiento de la NOM-004-SSA3-2012 del Expediente Clínico, promoviendo el registro estructurado de la información médica, la trazabilidad de la atención, la integridad documental y la disponibilidad de la información clínica para fines asistenciales, administrativos y médico-legales.</span></li>
+                                                    
+                            
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Trazabilidad:</strong> La trazabilidad de notas médicas permite mantener un registro completo, seguro y auditable de todas las acciones realizadas sobre el expediente clínico electrónico, garantizando la integridad, confidencialidad y seguimiento histórico de la información médica del paciente.
+                            <br><br>
+                            Cada nota médica conserva evidencia detallada de su ciclo de vida, incluyendo usuario responsable, fecha y hora de creación, modificaciones realizadas, autorizaciones, actualizaciones y consultas efectuadas, permitiendo conocer quién generó, revisó o modificó la información en cualquier momento.
+                            <br><br>
+                            Este mecanismo asegura que las notas clínicas mantengan un historial inalterable de cambios, facilitando auditorías internas, cumplimiento normativo y la correcta continuidad de la atención médica. </span></li>
+
                         </ul>
                     </div>
                     <div class="tab-visual-content text-center">
@@ -86,6 +91,7 @@ Nutrición </span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Caja y Facturación CFDI 4.0:</strong> Facturación en tiempo real de la cuenta del paciente, permitiendo cobros parciales o finales, con integración automática a los estados de cuenta y cortes de caja.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Estados de Cuenta:</strong> Gestión integral de la cuenta del paciente con actualización en tiempo real de consumos, cargos, pagos y saldo disponible.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Concentrado de Ingresos:</strong> Gestión integral de caja con herramientas para cortes de caja y corte Z, control de ingresos, administración de estados de cuenta y reportes de utilidad bruta por cliente, cuenta o período.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Control de Almacén:</strong> Optimice la logística hospitalaria mediante una administración inteligente de almacenes y subalmacenes, con control en tiempo real de inventarios, distribución eficiente y trazabilidad de medicamentos, insumos y materiales utilizados en la atención del paciente.</span></li>
                             
                         </ul>
                     </div>
@@ -102,7 +108,7 @@ Nutrición </span></li>
             <div class="tab-pane" id="comercial">
                 <div class="grid-2-col items-center" style="grid-template-columns: 65% 35%;">
                     <div class="tab-text-content">
-                        <h3>Ventas, Aseguradoras y Convenios</h3>
+                        <h3>Ventas</h3>
                         <p>Impulse la eficiencia de los servicios quirúrgicos con herramientas para generar presupuestos, administrar paquetes quirúrgicos y controlar el consumo de insumos en tiempo real.</p>
                         <ul class="module-bullets">
                             <li><i class="fa-solid fa-check"></i> <span><strong>Control de Paquetes:</strong> Configuración de paquetes clínicos personalizados con seguimiento de consumos en tiempo real, cálculo de excedentes y administración automática de cargos adicionales por medicamentos, insumos y procedimientos no incluidos.</span></li>

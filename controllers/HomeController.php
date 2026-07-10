@@ -67,7 +67,7 @@ class HomeController {
      * Render the Contacto page
      */
     public function contacto() {
-        $title = "Agendar Demo y Cotización | HistoMedic";
+        $title = "Agendar Demostración y Cotización | HistoMedic";
         $metaDescription = "Póngase en contacto con HistoMedic. Rellene el formulario para agendar una reunión por teams o zoom personalizada y sin compromiso.";
         
         require_once __DIR__ . '/../views/layout/header.php';

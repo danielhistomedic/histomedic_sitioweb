@@ -98,7 +98,7 @@
                 <i class="fa-solid fa-chevron-down"></i>
             </button>
             <div class="faq-answer">
-                <p>Sí, contamos con un equipo experto en migración de datos capaz de extraer los expedientes clínicos y bases de datos históricas de pacientes desde archivos de Excel u otros sistemas SQL para cargarlos directamente en HistoMedic.</p>
+                <p>Sí, se cargan los datos de pacientes desde archivos de Excel para cargarlos directamente en HistoMedic.</p>
             </div>
         </div>
 
