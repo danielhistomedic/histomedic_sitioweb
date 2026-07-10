@@ -144,13 +144,13 @@
             <div class="benefit-card reveal">
                 <div class="benefit-icon"><i class="fa-solid fa-envelope"></i></div>
                 <h3>Ventas</h3>
-                <p><a href="mailto:ventas@histomedic.com" style="color: inherit; text-decoration: none; font-weight: 600;">ventas@histomedic.com</a></p>
+                <p><a href="mailto:ventas@histomedic.mx" style="color: inherit; text-decoration: none; font-weight: 600;">ventas@histomedic.mx</a></p>
             </div>
             
             <div class="benefit-card reveal">
                 <div class="benefit-icon"><i class="fa-solid fa-envelope"></i></div>
                 <h3>Soporte Sistema</h3>
-                <p><a href="mailto:soporte@histomedic.com" style="color: inherit; text-decoration: none; font-weight: 600;">soporte@histomedic.com</a></p>
+                <p><a href="mailto:soporte@histomedic.mx" style="color: inherit; text-decoration: none; font-weight: 600;">soporte@histomedic.mx</a></p>
             </div>
         </div>
     </div>

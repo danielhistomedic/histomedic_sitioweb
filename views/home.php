@@ -117,7 +117,7 @@
     <div class="container text-center max-w-800">
         <span class="section-badge badge-accent">Casos de Éxito</span>
         <h2>Confían en HistoMedic</h2>
-        <p class="section-subtitle">Grandes hospitales y prestigiosos consultorios médicos ya automatizan su operación con nosotros.</p>
+        <p class="section-subtitle">Grandes hospitales y clinicas ya automatizan su operación con nosotros.</p>
     </div>
     
     <!-- Stats Row -->
@@ -142,10 +142,10 @@
     <div class="container logos-container" style="margin-top: 50px;">
         <p class="logos-title">Nuestra Red de Clientes</p>
         <div class="logos-flex">
-            <div class="client-logo-card"><i class="fa-solid fa-hospital"></i> Hospital Ángeles</div>
-            <div class="client-logo-card"><i class="fa-solid fa-hospital-user"></i> Clinica San José</div>
-            <div class="client-logo-card"><i class="fa-solid fa-clinic-medical"></i> Centro Médico del Sur</div>
-            <div class="client-logo-card"><i class="fa-solid fa-kit-medical"></i> Grupo Quirúrgico CDMX</div>
+            <div class="client-logo-card"><i class="fa-solid fa-hospital"></i> Centro Médico Belén Arturo Hernndez Máximo</div>
+            <div class="client-logo-card"><i class="fa-solid fa-hospital-user"></i> Clinica Biomedica</div>
+            <div class="client-logo-card"><i class="fa-solid fa-clinic-medical"></i> Fundación ARTHER Salud A.C.</div>
+            <div class="client-logo-card"><i class="fa-solid fa-kit-medical"></i> Central Médica del Angel</div>
         </div>
     </div>
 </section>
@@ -154,7 +154,7 @@
 <section class="pricing-cta-box text-center section-padding" style="padding: 60px 0;">
     <div class="container max-w-800">
         <h2>Lleve su institución médica al siguiente nivel</h2>
-        <p style="color: var(--color-dark-muted); margin-bottom: 25px;">Agende una demo gratuita y personalizada hoy mismo. Nuestros ingenieros le guiarán en el proceso.</p>
+        <p style="color: var(--color-dark-muted); margin-bottom: 25px;">Agende una demo gratuita y personalizada hoy mismo. Nuestros ingenieros y Médicos le guiarán en el proceso.</p>
         <a href="index.php?route=contacto" class="btn btn-primary btn-large">Agendar Presentación en Vivo <i class="fa-solid fa-calendar-days"></i></a>
     </div>
 </section>

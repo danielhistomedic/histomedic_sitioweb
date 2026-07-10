@@ -13,7 +13,7 @@
                 </div>
                 <div class="info-line">
                     <i class="fa-solid fa-envelope"></i>
-                    <p><a href="mailto:contacto@histomedic.com" style="color: #aaaaaa; text-decoration: none;">contacto@histomedic.com</a></p>
+                    <p><a href="mailto:contacto@histomedic.mx" style="color: #aaaaaa; text-decoration: none;">contacto@histomedic.mx</a></p>
                 </div>
             </div>
 
