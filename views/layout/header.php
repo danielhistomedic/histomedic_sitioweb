@@ -17,8 +17,45 @@
 
     <!-- Custom Style Sheet -->
     <link rel="stylesheet" href="public/css/style.css?v=<?php echo file_exists(__DIR__ . '/../../public/css/style.css') ? filemtime(__DIR__ . '/../../public/css/style.css') : time(); ?>">
+
+
+    <style>
+        .whatsapp-float{
+            position:fixed;
+            width:60px;
+            height:60px;
+            bottom:20px;
+            right:20px;
+            background:#25D366;
+            color:#fff;
+            border-radius:50%;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:30px;
+            text-decoration:none;
+            box-shadow:0 4px 10px rgba(0,0,0,.3);
+            z-index:9999;
+        }
+ 
+        .whatsapp-float:hover{
+            background:#1DA851;
+        }
+    </style>
+
+
 </head>
 <body class="loading-active">
+
+
+    <a href="https://wa.me/527714145162?text=Hola,%20me%20gustaría%20recibir%20más%20información."
+    target="_blank"
+    class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+
+
     <!-- HistoMedic Preloader -->
     <div id="preloader" class="preloader">
         <div class="preloader-content">
@@ -38,7 +75,7 @@
     <div class="top-bar">
         <div class="container top-bar-content">
             <span class="top-info"><i class="fa-solid fa-location-dot"></i> Pachuca de Soto, Hidalgo.</span>
-            <span class="top-info"><i class="fa-brands fa-whatsapp"></i> <a href="tel:+527714145162">+52 771 414 5162</a></span>
+            <span class="top-info"><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/527714145162?text=Hola,%20me%20interesa%20obtener%20información%20sobre%20HistoMedic." target="_blank">+52 771 414 5162</a></span>
             <span class="top-info"><i class="fa-regular fa-envelope"></i> <a href="mailto:contacto@histomedic.mx">contacto@histomedic.mx</a></span>
             <span class="top-badge"><i class="fa-solid fa-shield-halved"></i> NOM-012-SSA3-2012</span>
         </div>

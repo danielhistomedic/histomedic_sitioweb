@@ -5,7 +5,9 @@
             <div class="col-lg-12">
                 <div class="hero-content">
                     <span class="badge badge-accent fade-in-up">Tecnología Médica Avanzada</span>
-                    <h1 class="hero-title fade-in-up">HistoMedic</h1>
+                    <h1 class="hero-title fade-in-up">
+                        <img src="public/images/logo-white.svg" alt="HistoMedic" class="hero-logo-img">
+                    </h1>
                     <h2 class="hero-subtitle fade-in-up">Sistema de Gestión Hospitalaria</h2>
                     <p class="hero-description fade-in-up">
                         Optimice y automatice la operación clínica y administrativa de su clínica u hospital con la plataforma líder que conecta expedientes, inventarios y caja en tiempo real.
