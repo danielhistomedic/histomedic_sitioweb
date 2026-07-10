@@ -424,7 +424,7 @@ p {
 .hero-section {
     position: relative;
     /* Rich left-to-right gradient overlay to naturally highlight text elements on top of the bright image background */
-    background-image: linear-gradient(to right, rgba(0, 32, 70, 0.85) 0%, rgba(0, 46, 93, 0.65) 50%, rgba(0, 46, 93, 0.3) 100%), url(../images/hero-medical-bg.png);
+    background-image: linear-gradient(to right, rgba(0, 32, 70, 0.85) 0%, rgba(0, 46, 93, 0.65) 50%, rgba(0, 46, 93, 0.3) 100%), url(../images/hero-medical-bg.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -483,7 +483,8 @@ p {
 .hero-subtitle {
     font-size: 1.25rem;
     font-weight: 700;
-    color: #4fc3f7; /* High contrast cyan for premium feel and legibility */
+    color: #4fc3f7;
+    /* High contrast cyan for premium feel and legibility */
     margin-bottom: 15px;
     text-transform: uppercase;
     letter-spacing: 1.5px;
@@ -492,7 +493,8 @@ p {
 
 .hero-description {
     font-size: 1rem;
-    color: #ffffff; /* Pure white for high legibility */
+    color: #ffffff;
+    /* Pure white for high legibility */
     margin-bottom: 25px;
     line-height: 1.65;
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65), 0 1px 3px rgba(0, 0, 0, 0.45);

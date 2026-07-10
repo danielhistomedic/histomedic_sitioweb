@@ -36,10 +36,10 @@ if (empty($_SESSION['csrf_token'])) {
 }
 
 // Error logging setup (In development we display them; in production we log them)
-$displayErrors = getenv('DISPLAY_ERRORS') !== false ? (int)getenv('DISPLAY_ERRORS') : 0;
-ini_set('display_errors', $displayErrors);
-ini_set('log_errors', 1);
-error_reporting(E_ALL);
+// $displayErrors = getenv('DISPLAY_ERRORS') !== false ? (int)getenv('DISPLAY_ERRORS') : 0;
+// ini_set('display_errors', $displayErrors);
+// ini_set('log_errors', 1);
+// error_reporting(E_ALL);
 
 // Capture route parameter
 $route = $_GET['route'] ?? 'home';
