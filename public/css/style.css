@@ -1252,7 +1252,7 @@ p {
     transition: transform 0.25s ease;
 }
 
-.faq-item.active .faq-question i {
+.faq-item.open .faq-question i {
     transform: rotate(180deg);
     color: var(--color-primary);
 }
@@ -1965,7 +1965,7 @@ p {
 }
 
 /* FAQ Active Icon Accent */
-.faq-item.active .faq-question i {
+.faq-item.open .faq-question i {
     color: var(--color-accent-orange) !important;
 }
 

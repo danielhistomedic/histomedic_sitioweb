@@ -3,9 +3,15 @@
     <div class="container text-center max-w-800">
         <span class="section-badge badge-accent">Esquemas Flexibles</span>
         <h2>Planes adaptados a su capacidad</h2>
-        <p class="section-subtitle">Licenciamiento adaptativo según el número de camas operativas de su institución. Todos los planes incluyen usuarios ilimitados.</p>
+        <p class="section-subtitle">Licenciamiento adaptativo según el número de camas operativas de su institución. Todos los planes incluyen usuarios ilimitados. <br>Precios No Incluyen IVA</p>
     </div>
     
+    <div class="container text-center max-w-800">
+        <p>Todos los planes de HistoMedic incluyen el 100 % de las funcionalidades del sistema, sin restricciones de módulos, usuarios o accesos. La única diferencia entre los planes es la capacidad operativa recomendada, basada en el número de camas de la institución para garantizar un rendimiento óptimo.</p>
+
+    </div>
+ 
+
     <div class="container table-container reveal">
         <table class="pricing-table">
             <thead>
@@ -13,52 +19,48 @@
                     <th>Plan</th>
                     <th>Camas</th>
                     <th>Usuarios</th>
-                    <th>Módulos Incluidos</th>
-                    <th>Esquema</th>
+                    <th>Esquema (Mensual)</th>
                 </tr>
             </thead>
             <tbody>
-                <tr>
-                    <td class="plan-name">Consultorio</td>
-                    <td>1 – 5</td>
-                    <td><span class="badge-status status-success">Ilimitados</span></td>
-                    <td>Expediente Clínico, Agenda Médica, Caja y Recetas</td>
-                    <td><a href="index.php?route=contacto&plan=Consultorio&camas=5" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">Cotizar</a></td>
-                </tr>
+               
                 <tr>
                     <td class="plan-name">Clínica Básica</td>
-                    <td>6 – 20</td>
+                    <td>1 – 5</td>
                     <td><span class="badge-status status-success">Ilimitados</span></td>
-                    <td>Módulos administrativos, Facturación SAT, Caja y Compras</td>
-                    <td><a href="index.php?route=contacto&plan=Clinica%20Basica&camas=20" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">Cotizar</a></td>
+                                     <td><a href="index.php?route=contacto&plan=Clinica%20Basica" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">$10,000.00</a></td>
+                </tr>
+                 <tr class="plan-recommended">
+                    <td class="plan-name">Clínica Estándar <span class="badge-rec">Más Popular</span></td>
+                    <td>6 – 10</td>
+                    <td><span class="badge-status status-success">Ilimitados</span></td>
+                                       <td><a href="index.php?route=contacto&plan=Clinica%20Estandar" class="btn btn-primary" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px; color: white;">$13,000.00</a></td>
                 </tr>
                 <tr>
                     <td class="plan-name">Clínica Mediana</td>
-                    <td>21 – 50</td>
+                    <td>11 – 20</td>
                     <td><span class="badge-status status-success">Ilimitados</span></td>
-                    <td>Hospitalización, Quirófanos, Farmacia, Inventarios e Imagen</td>
-                    <td><a href="index.php?route=contacto&plan=Clinica%20Mediana&camas=50" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">Cotizar</a></td>
+                   
+                    <td><a href="index.php?route=contacto&plan=Clinica%20Mediana&camas=20" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">$17,000.00</a></td>
                 </tr>
-                <tr class="plan-recommended">
-                    <td class="plan-name">Hospital <span class="badge-rec">Más Popular</span></td>
-                    <td>51 – 100</td>
+                <tr>
+                    <td class="plan-name">Hospital</td>
+                    <td>21 – 35</td>
                     <td><span class="badge-status status-success">Ilimitados</span></td>
-                    <td>Todos los módulos clínicos, administrativos + Inteligencia de Negocio</td>
-                    <td><a href="index.php?route=contacto&plan=Hospital&camas=100" class="btn btn-primary" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px; color: white;">Cotizar</a></td>
+                   
+                    <td><a href="index.php?route=contacto&plan=Hospital" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">Cotizar</a></td>
                 </tr>
                 <tr>
                     <td class="plan-name">Hospital Plus</td>
-                    <td>101 – 200</td>
+                    <td>36 – 50</td>
                     <td><span class="badge-status status-success">Ilimitados</span></td>
-                    <td>Todos los módulos + IA, Integraciones y MultiSucursal</td>
-                    <td><a href="index.php?route=contacto&plan=Hospital%20Plus&camas=200" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">Cotizar</a></td>
+                                       <td><a href="index.php?route=contacto&plan=Hospital%20Plus" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">Cotizar</a></td>
                 </tr>
                 <tr>
                     <td class="plan-name">Corporativo</td>
-                    <td>Más de 200</td>
+                    <td>Grupo de Hospitales</td>
                     <td><span class="badge-status status-success">Ilimitados</span></td>
-                    <td>Solución y servidores dedicados de alta disponibilidad personalizados</td>
-                    <td><a href="index.php?route=contacto&plan=Corporativo&camas=250" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">Cotizar</a></td>
+                                       <td><a href="index.php?route=contacto&plan=Corporativo" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">Cotizar</a></td>
                 </tr>
             </tbody>
         </table>
@@ -75,7 +77,7 @@
             <span><i class="fa-solid fa-check text-green"></i> Configuración inicial</span>
         </div>
         <div class="pricing-cta-box" style="margin-top: 30px;">
-            <a href="index.php?route=contacto" class="btn btn-primary btn-large">Precios</a>
+            <a href="index.php?route=contacto" class="btn btn-primary btn-large">Contáctanos</a>
         </div>
     </div>
 </section>
@@ -107,23 +109,23 @@
                 <i class="fa-solid fa-chevron-down"></i>
             </button>
             <div class="faq-answer">
-                <p>HistoMedic cuenta con arquitecturas híbridas. Puede instalarse en un servidor local dentro de su clínica para funcionar en red local sin depender de internet, o bien desplegarse en servidores en la nube para acceso remoto total. Ambas versiones sincronizan de forma segura.</p>
+                <p>HistoMedic cuenta con arquitecturas híbridas. Puede instalarse en un servidor local dentro de su clínica para funcionar en red local sin depender de internet.</p>
             </div>
         </div>
 
         <!-- FAQ 3 -->
         <div class="faq-item reveal">
             <button class="faq-question">
-                <span>¿HistoMedic incluye expediente clínico electrónico avalado?</span>
+                <span>¿HistoMedic cumple con la Norma del Expediente Clínico?</span>
                 <i class="fa-solid fa-chevron-down"></i>
             </button>
             <div class="faq-answer">
-                <p>Totalmente. HistoMedic cumple al 100% con la norma oficial mexicana <strong>NOM-004-SSA3-2012</strong> de sistemas de información de registro electrónico para la salud y la <strong>NOM-004-SSA3-2012</strong> de expedientes clínicos, asegurando validez jurídica en las firmas electrónicas y en el almacenamiento de notas médicas.</p>
+                <p>Totalmente. HistoMedic cumple al 100% con la norma oficial mexicana <strong>NOM-004-SSA3-2012</strong> Del expediente clínico.</p>
             </div>
         </div>
 
         <!-- FAQ 4 -->
-        <div class="faq-item reveal">
+        <!-- <div class="faq-item reveal">
             <button class="faq-question">
                 <span>¿Puede integrarse con equipos biomédicos de laboratorio e imagen?</span>
                 <i class="fa-solid fa-chevron-down"></i>
@@ -131,7 +133,7 @@
             <div class="faq-answer">
                 <p>Sí, el sistema soporta protocolos HL7 y DICOM para comunicarse directamente con analizadores químicos automáticos de laboratorio y servidores PACS de radiología, cargando automáticamente los reportes e imágenes directo al expediente del paciente.</p>
             </div>
-        </div>
+        </div> -->
 
         <!-- FAQ 5 -->
         <div class="faq-item reveal">
@@ -140,7 +142,7 @@
                 <i class="fa-solid fa-chevron-down"></i>
             </button>
             <div class="faq-answer">
-                <p>Ofrecemos soporte técnico a través de canales dedicados de chat, teléfono y conexiones de escritorio remoto. Además, todos los planes de soporte incluyen monitoreo proactivo de la base de datos para prevenir incidentes antes de que afecten la operación.</p>
+                <p>Ofrecemos soporte técnico a través de teléfono y conexiones de escritorio remoto (Teamviewer). Además, todos los planes de soporte incluyen monitoreo proactivo de la base de datos para prevenir incidentes antes de que afecten la operación.</p>
             </div>
         </div>
 
@@ -151,7 +153,7 @@
                 <i class="fa-solid fa-chevron-down"></i>
             </button>
             <div class="faq-answer">
-                <p>Para consultorios y clínicas pequeñas, el sistema se despliega y capacita en 2 a 3 semanas. Para hospitales medianos y grandes con hospitalización e inventario centralizado, el proceso de parametrización y puesta en marcha toma de 4 a 6 semanas.</p>
+                <p>Para clínicas pequeñas y estándar, el sistema se despliega y capacita en 2 meses. Para hospitales medianos y grandes con hospitalización e inventario centralizado, el proceso de parametrización y puesta en marcha toma de 3 a 5 meses.</p>
             </div>
         </div>
     </div>

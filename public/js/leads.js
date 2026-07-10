@@ -80,7 +80,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (tipoSolicitud) tipoSolicitud.value = "cotizacion";
         if (txtArea) {
-            txtArea.value = `Deseo cotizar el Plan ${decodeURIComponent(planParam)} para mi clínica.`;
+            txtArea.value = `Deseo cotizar el Plan ${decodeURIComponent(planParam)}.`;
             validateField(fields.mensaje);
         }
         if (camasInput && camasParam) {
@@ -123,7 +123,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             if (planNameAttr) {
                 tipoSolicitud.value = "cotizacion";
-                txtArea.value = `Deseo cotizar el Plan ${planNameAttr.replace('Más Popular', '').trim()} para mi clínica.`;
+                txtArea.value = `Deseo cotizar el Plan ${planNameAttr.replace('Más Popular', '').trim()}.`;
 
                 // Parse beds
                 const cleanBeds = bedsAttr.split('–')[0].split(' ')[0].trim();

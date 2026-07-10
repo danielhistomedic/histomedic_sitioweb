@@ -177,10 +177,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 const faqItem = question.parentElement;
                 const answer = faqItem.querySelector('.faq-answer');
                 
-                // Toggle active class on item
-                faqItem.classList.toggle('active');
+                // Toggle open class on item
+                faqItem.classList.toggle('open');
 
-                if (faqItem.classList.contains('active')) {
+                if (faqItem.classList.contains('open')) {
                     answer.style.maxHeight = answer.scrollHeight + 'px';
                 } else {
                     answer.style.maxHeight = '0';
@@ -189,8 +189,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 // Close other FAQ items
                 faqQuestions.forEach(otherQuestion => {
                     const otherItem = otherQuestion.parentElement;
-                    if (otherItem !== faqItem && otherItem.classList.contains('active')) {
-                        otherItem.classList.remove('active');
+                    if (otherItem !== faqItem && otherItem.classList.contains('open')) {
+                        otherItem.classList.remove('open');
                         otherItem.querySelector('.faq-answer').style.maxHeight = '0';
                     }
                 });

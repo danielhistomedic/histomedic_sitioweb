@@ -38,23 +38,32 @@
                         <h3>Gestión Clínica Centrada en el Paciente</h3>
                         <p>Diseñada para facilitar el trabajo médico y enfermería cumpliendo estrictamente con los expedientes digitales.</p>
                         <ul class="module-bullets">
+                              <li><i class="fa-solid fa-check"></i> <span><strong>Trazabilidad:</strong> La trazabilidad de notas médicas permite mantener un registro completo, seguro y auditable de todas las acciones realizadas sobre el expediente clínico electrónico, garantizando la integridad, confidencialidad y seguimiento histórico de la información médica del paciente.
+<br><br>
+Cada nota médica conserva evidencia detallada de su ciclo de vida, incluyendo usuario responsable, fecha y hora de creación, modificaciones realizadas, autorizaciones, actualizaciones y consultas efectuadas, permitiendo conocer quién generó, revisó o modificó la información en cualquier momento.
+<br><br>
+Este mecanismo asegura que las notas clínicas mantengan un historial inalterable de cambios, facilitando auditorías internas, cumplimiento normativo y la correcta continuidad de la atención médica. </span></li>
+                         
                             <li><i class="fa-solid fa-check"></i> <span><strong>Cumplimiento Normativo:</strong> Diseñado para apoyar el cumplimiento de la NOM-004-SSA3-2012 del Expediente Clínico, promoviendo el registro estructurado de la información médica, la trazabilidad de la atención, la integridad documental y la disponibilidad de la información clínica para fines asistenciales, administrativos y médico-legales.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Expediente Clínico Electrónico:</strong> Gestión integral del expediente clínico electrónico con historial médico unificado del paciente, disponible para consulta, impresión y exportación, garantizando la trazabilidad de la información y el cumplimiento de los requisitos médico-legales.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Consulta Externa:</strong> Administración de consultas médicas con registro estructurado de historia clínica, notas de evolución, diagnósticos, tratamientos, recetas y seguimiento del paciente, conforme a la NOM-004-SSA3-2012 para consulta general y de especialidad.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Urgencias:</strong> Control integral de la atención de urgencias mediante registro de triage, notas médicas, evolución clínica, procedimientos, diagnósticos y egreso del paciente, alineado con la NOM-004-SSA3-2012.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Hospitalización:</strong> Gestión completa del proceso hospitalario, incluyendo notas de ingreso y egreso, evolución médica, interconsultas, procedimientos quirúrgicos, registros anestésicos y seguimiento de la estancia hospitalaria, conforme a la NOM-004-SSA3-2012.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Enfermería:</strong> Administración de los cuidados de enfermería mediante el registro de signos vitales, valoración clínica, administración de medicamentos, balance hídrico, transfusiones, escalas de riesgo (caídas, dolor y úlceras por presión), observaciones y demás indicadores asistenciales, en cumplimiento de la NOM-004-SSA3-2012.</span></li>
-                            <li><i class="fa-solid fa-check"></i> <span><strong>Recetas y Consentimientos:</strong> Generación electrónica de recetas médicas, órdenes e indicaciones, así como administración de consentimientos informados con firmas digitalizadas para hospitalización, procedimientos quirúrgicos, anestesia, transfusiones y otros formatos institucionales.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Recetas, Consentimientos y Solicitudes de Laboratorio e Imagen:</strong> Generación de recetas médicas, órdenes e indicaciones, así como administración de consentimientos informados con firmas digitalizadas para hospitalización, procedimientos quirúrgicos, anestesia, transfusiones y otros formatos institucionales. Solictudes de Laboratorio Clinico, Rayos X, Tomografía, Ultrasonido, Resonancia Magnética, etc.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Especialidades Médicas:</strong> Plataforma adaptable a múltiples especialidades con formatos clínicos específicos para:
 
 Medicina General, 
 Pediatría, 
 Ginecología y Obstetricia,
 Cirugía General y Especialidades Quirúrgicas,
+Urología,
+Medicina Interna,
+Anestesiología,
 Psicología,
 Terapia Física y Rehabilitación,
 Odontología,
-Alergología
+Alergología y
 Nutrición </span></li>
                         </ul>
                     </div>
@@ -181,8 +190,8 @@ Nutrición </span></li>
 <!-- Highlight Features -->
 <section class="features-section section-padding">
     <div class="container text-center max-w-800">
-        <span class="section-badge badge-accent">Tecnología de Punta</span>
-        <h2>Funcionalidades de Próxima Generación</h2>
+        <span class="section-badge badge-accent">Tecnología</span>
+        <!-- <h2>Funcionalidades de Próxima Generación</h2> -->
         <p class="section-subtitle">HistoMedic incorpora las herramientas tecnológicas que definirán el futuro de la medicina hospitalaria.</p>
     </div>
     
@@ -339,7 +348,40 @@ Nutrición </span></li>
             </div>
             <div class="specialty-info-box">
                 <h4>Clínicas Especializadas</h4>
-                <p>Configuraciones de múltiples consultorios, agendas, cajas de cobro y módulos para la atención al paciente.</p>
+                <p>Configuraciones de múltiples consultorios en la clínica, agendas, cajas de cobro y módulos para la atención al paciente.</p>
+            </div>
+        </div>
+
+        <!-- 10. Urología -->
+        <div class="specialty-feature-box reveal">
+            <div class="specialty-icon-box">
+                <i class="fa-solid fa-mars"></i>
+            </div>
+            <div class="specialty-info-box">
+                <h4>Urología</h4>
+                <p>Registro clínico para patologías del sistema urinario y reproductor masculino, y seguimiento de procedimientos quirúrgicos urológicos.</p>
+            </div>
+        </div>
+
+        <!-- 11. Medicina Interna -->
+        <div class="specialty-feature-box reveal">
+            <div class="specialty-icon-box">
+                <i class="fa-solid fa-stethoscope"></i>
+            </div>
+            <div class="specialty-info-box">
+                <h4>Medicina Interna</h4>
+                <p>Manejo integral y diagnóstico de enfermedades complejas del adulto, control de pacientes crónicos y expediente estructurado.</p>
+            </div>
+        </div>
+
+        <!-- 12. Anestesiología -->
+        <div class="specialty-feature-box reveal">
+            <div class="specialty-icon-box">
+                <i class="fa-solid fa-syringe"></i>
+            </div>
+            <div class="specialty-info-box">
+                <h4>Anestesiología</h4>
+                <p>Valoración preanestésica digital, registro de monitoreo transoperatorio y hoja de recuperación post-anestesia.</p>
             </div>
         </div>
     </div>

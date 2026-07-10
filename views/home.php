@@ -101,8 +101,7 @@
                     HistoMedic es la plataforma integral líder en expediente clínico electrónico y administración hospitalaria en México. Ayudamos a clínicas y hospitales de todos los tamaños a digitalizar sus flujos de trabajo, garantizando seguridad, eficiencia y cumplimiento normativo.
                 </p>
                 <div style="display: flex; gap: 15px; margin-top: 25px;">
-                    <a href="index.php?route=plataforma" class="btn btn-primary">Ver la Plataforma <i class="fa-solid fa-chevron-right" style="font-size: 0.75rem;"></i></a>
-                    <a href="index.php?route=modulos" class="btn btn-outline">Explorar Módulos</a>
+                                        <a href="index.php?route=modulos" class="btn btn-outline">Explorar Módulos</a>
                 </div>
             </div>
             <div class="reveal">
@@ -126,7 +125,7 @@
     <div class="container stats-row-container">
         <div class="grid-3-col text-center stats-grid">
             <div class="stat-item reveal">
-                <span class="stat-number">+15</span>
+                <span class="stat-number">+17</span>
                 <span class="stat-text">Años de experiencia en el sector salud</span>
             </div>
             <div class="stat-item reveal">
@@ -144,7 +143,7 @@
     <div class="container logos-container" style="margin-top: 50px;">
         <p class="logos-title">Nuestra Red de Clientes</p>
         <div class="logos-flex">
-            <div class="client-logo-card"><i class="fa-solid fa-hospital"></i> Centro Médico Belén Arturo Hernndez Máximo</div>
+            <div class="client-logo-card"><i class="fa-solid fa-hospital"></i> Centro Médico Belén Arturo Hernández Máximo</div>
             <div class="client-logo-card"><i class="fa-solid fa-hospital-user"></i> Clinica Biomedica</div>
             <div class="client-logo-card"><i class="fa-solid fa-clinic-medical"></i> Fundación ARTHER Salud A.C.</div>
             <div class="client-logo-card"><i class="fa-solid fa-kit-medical"></i> Central Médica del Angel</div>
@@ -156,7 +155,7 @@
 <section class="pricing-cta-box text-center section-padding" style="padding: 60px 0;">
     <div class="container max-w-800">
         <h2>Lleve su institución médica al siguiente nivel</h2>
-        <p style="color: var(--color-dark-muted); margin-bottom: 25px;">Agende una demo gratuita y personalizada hoy mismo. Nuestros ingenieros y Médicos le guiarán en el proceso.</p>
+        <p style="color: var(--color-dark-muted); margin-bottom: 25px;">Agende una prentación personalizada hoy mismo. Nuestros ingenieros y Médicos le guiarán en el proceso.</p>
         <a href="index.php?route=contacto" class="btn btn-primary btn-large">Agendar Presentación en Vivo <i class="fa-solid fa-calendar-days"></i></a>
     </div>
 </section>
