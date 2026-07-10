@@ -3,19 +3,17 @@
         <div class="container footer-grid">
             <!-- Column 1: Location -->
             <div class="footer-col brand-col">
-                <h3>Contacto y Ubicación</h3>
+                <h3>Matriz</h3>
                 <div class="info-line">
                     <i class="fa-solid fa-location-dot"></i>
                     <p>
-                        <strong>HistoMedic CDMX</strong><br>
-                        Av. de los Insurgentes Sur 1457<br>
-                        Col. Mixcoac, Benito Juárez<br>
-                        CP 03910, CDMX, México
+                        <strong>HistoMedic</strong><br>
+                        Pachuca de Soto, Hidalgo.
                     </p>
                 </div>
                 <div class="info-line">
                     <i class="fa-solid fa-envelope"></i>
-                    <p><a href="mailto:info@histomedic.com" style="color: #aaaaaa; text-decoration: none;">info@histomedic.com</a></p>
+                    <p><a href="mailto:contacto@histomedic.com" style="color: #aaaaaa; text-decoration: none;">contacto@histomedic.com</a></p>
                 </div>
             </div>
 
@@ -41,21 +39,25 @@
                 <h3>Atención Urgente</h3>
                 <div class="contact-details">
                     <p style="color: #aaaaaa; font-size: 0.85rem; margin-bottom: 8px;">Línea de soporte y demostraciones:</p>
-                    <a href="tel:+525551234567">
-                        <strong>(55) 5123-4567</strong>
+                    <a href="tel:+527714145162">
+                        <strong>771 414 5162</strong>
+                    </a>
+                    <a href="tel:+527717091804">
+                        <strong>771 709 1804</strong>
                     </a>
                 </div>
             </div>
 
-            <!-- Column 4: Social Media -->
+
+            <!-- Column 4: Social Media  -->
             <div class="footer-col">
                 <h3>Redes Sociales</h3>
-                <p style="color: #aaaaaa; font-size: 0.85rem; margin-bottom: 15px;">Siga nuestras actualizaciones en el sector salud.</p>
+                <p style="color: #aaaaaa; font-size: 0.85rem; margin-bottom: 15px;">Siguenos en nuestras redes sociales.</p>
                 <div class="social-links">
                     <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-instagram"></i></a>
+                    <!-- <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a> -->
                 </div>
             </div>
         </div>
@@ -63,7 +65,7 @@
         <!-- Footer Bottom -->
         <div class="footer-bottom">
             <div class="container footer-bottom-content">
-                <p class="copyright">&copy; <?php echo date('Y'); ?> HistoMedic. Todos los derechos reservados. Diseñado para el sector salud.</p>
+                <p class="copyright">&copy; <?php echo date('Y'); ?> HistoMedic. Todos los derechos reservados.</p>
                 <div class="legal-links">
                     <a href="index.php?route=privacidad">Aviso de Privacidad</a>
                     <span class="divider">|</span>
@@ -82,7 +84,7 @@
     <div class="toast-container" id="toastContainer"></div>
 
     <!-- Custom Scripts -->
-    <script src="public/js/main.js"></script>
-    <script src="public/js/leads.js"></script>
+    <script src="public/js/main.js?v=<?php echo file_exists(__DIR__ . '/../../public/js/main.js') ? filemtime(__DIR__ . '/../../public/js/main.js') : time(); ?>"></script>
+    <script src="public/js/leads.js?v=<?php echo file_exists(__DIR__ . '/../../public/js/leads.js') ? filemtime(__DIR__ . '/../../public/js/leads.js') : time(); ?>"></script>
 </body>
 </html>

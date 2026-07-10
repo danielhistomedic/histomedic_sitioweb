@@ -188,6 +188,6 @@
 <section class="pricing-cta-box text-center section-padding bg-light" style="padding: 40px 0;">
     <div class="container">
         <h3 style="margin-bottom: 15px;">¿Listo para digitalizar su hospital?</h3>
-        <a href="index.php?route=contacto" class="btn btn-primary btn-large">Agendar Demo Gratis</a>
+        <a href="index.php?route=contacto" class="btn btn-primary btn-large">Agendar Presentación en Vivo</a>
     </div>
 </section>

@@ -44,7 +44,7 @@ class HomeController {
      */
     public function normatividad() {
         $title = "Normatividad y Seguridad | HistoMedic";
-        $metaDescription = "Cumplimiento normativo estricto bajo NOM-024-SSA3, NOM-004-SSA3 y leyes de protección de datos en el sector salud mexicano.";
+        $metaDescription = "Cumplimiento normativo estricto bajo NOM-004-SSA3-2012 y leyes de protección de datos en el sector salud mexicano.";
         
         require_once __DIR__ . '/../views/layout/header.php';
         require_once __DIR__ . '/../views/normatividad.php';

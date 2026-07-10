@@ -18,9 +18,9 @@
             <button class="tab-btn" data-target="comercial">
                 <i class="fa-solid fa-handshake"></i> Área Comercial
             </button>
-            <button class="tab-btn" data-target="rh">
+            <!-- <button class="tab-btn" data-target="rh">
                 <i class="fa-solid fa-users"></i> Recursos Humanos
-            </button>
+            </button> -->
             <button class="tab-btn" data-target="inventarios">
                 <i class="fa-solid fa-boxes-stacked"></i> Inventarios
             </button>
@@ -33,16 +33,29 @@
         <div class="tabs-content">
             <!-- Clinico -->
             <div class="tab-pane active" id="clinico">
-                <div class="grid-2-col items-center">
+                <div class="grid-2-col items-center" style="grid-template-columns: 65% 35%;">
                     <div class="tab-text-content">
                         <h3>Gestión Clínica Centrada en el Paciente</h3>
-                        <p>Diseñada para facilitar el trabajo médico y de enfermería, cumpliendo estrictamente con los expedientes digitales.</p>
+                        <p>Diseñada para facilitar el trabajo médico y enfermería cumpliendo estrictamente con los expedientes digitales.</p>
                         <ul class="module-bullets">
-                            <li><i class="fa-solid fa-check"></i> <strong>Expediente Clínico Electrónico:</strong> Historial completo, alergias, antecedentes.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Consulta Externa y Urgencias:</strong> Registro de triage y notas rápidas.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Hospitalización y Terapia:</strong> Control de ingresos, camas e indicaciones.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Enfermería:</strong> Registro de signos vitales, medicamentos aplicados y notas de evolución.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Recetas Electrónicas y Consentimientos:</strong> Firmas digitales y formatos listos.</li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Cumplimiento Normativo:</strong> Diseñado para apoyar el cumplimiento de la NOM-004-SSA3-2012 del Expediente Clínico, promoviendo el registro estructurado de la información médica, la trazabilidad de la atención, la integridad documental y la disponibilidad de la información clínica para fines asistenciales, administrativos y médico-legales.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Expediente Clínico Electrónico:</strong> Gestión integral del expediente clínico electrónico con historial médico unificado del paciente, disponible para consulta, impresión y exportación, garantizando la trazabilidad de la información y el cumplimiento de los requisitos médico-legales.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Consulta Externa:</strong> Administración de consultas médicas con registro estructurado de historia clínica, notas de evolución, diagnósticos, tratamientos, recetas y seguimiento del paciente, conforme a la NOM-004-SSA3-2012 para consulta general y de especialidad.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Urgencias:</strong> Control integral de la atención de urgencias mediante registro de triage, notas médicas, evolución clínica, procedimientos, diagnósticos y egreso del paciente, alineado con la NOM-004-SSA3-2012.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Hospitalización:</strong> Gestión completa del proceso hospitalario, incluyendo notas de ingreso y egreso, evolución médica, interconsultas, procedimientos quirúrgicos, registros anestésicos y seguimiento de la estancia hospitalaria, conforme a la NOM-004-SSA3-2012.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Enfermería:</strong> Administración de los cuidados de enfermería mediante el registro de signos vitales, valoración clínica, administración de medicamentos, balance hídrico, transfusiones, escalas de riesgo (caídas, dolor y úlceras por presión), observaciones y demás indicadores asistenciales, en cumplimiento de la NOM-004-SSA3-2012.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Recetas y Consentimientos:</strong> Generación electrónica de recetas médicas, órdenes e indicaciones, así como administración de consentimientos informados con firmas digitalizadas para hospitalización, procedimientos quirúrgicos, anestesia, transfusiones y otros formatos institucionales.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Especialidades Médicas:</strong> Plataforma adaptable a múltiples especialidades con formatos clínicos específicos para:
+
+Medicina General, 
+Pediatría, 
+Ginecología y Obstetricia,
+Cirugía General y Especialidades Quirúrgicas,
+Psicología,
+Terapia Física y Rehabilitación,
+Odontología,
+Alergología
+Nutrición </span></li>
                         </ul>
                     </div>
                     <div class="tab-visual-content text-center">
@@ -56,15 +69,15 @@
 
             <!-- Administrativo -->
             <div class="tab-pane" id="administrativo">
-                <div class="grid-2-col items-center">
+                <div class="grid-2-col items-center" style="grid-template-columns: 65% 35%;">
                     <div class="tab-text-content">
-                        <h3>Control Administrativo y Fiscal Riguroso</h3>
-                        <p>Optimice la facturación, los flujos de efectivo y la contabilidad interna de su hospital sin esfuerzo.</p>
+                        <h3>Control Administrativo</h3>
+                        <p>Optimice la facturación, los flujos de estados de cuenta de los pacientes de su hospital sin esfuerzo.</p>
                         <ul class="module-bullets">
-                            <li><i class="fa-solid fa-check"></i> <strong>Caja y Facturación CFDI 4.0:</strong> Facturación inmediata del paciente o cobros parciales.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Cuentas por Cobrar y Pagar:</strong> Administración de aseguradoras, convenios y proveedores.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Bancos, Tesorería y Contabilidad:</strong> Conciliaciones bancarias y exportación de pólizas.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Costos y Compras:</strong> Análisis de rentabilidad por cirugía, procedimiento o médico.</li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Caja y Facturación CFDI 4.0:</strong> Facturación en tiempo real de la cuenta del paciente, permitiendo cobros parciales o finales, con integración automática a los estados de cuenta y cortes de caja.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Estados de Cuenta:</strong> Gestión integral de la cuenta del paciente con actualización en tiempo real de consumos, cargos, pagos y saldo disponible.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Concentrado de Ingresos:</strong> Gestión integral de caja con herramientas para cortes de caja y corte Z, control de ingresos, administración de estados de cuenta y reportes de utilidad bruta por cliente, cuenta o período.</span></li>
+                            
                         </ul>
                     </div>
                     <div class="tab-visual-content text-center">
@@ -78,14 +91,13 @@
 
             <!-- Comercial -->
             <div class="tab-pane" id="comercial">
-                <div class="grid-2-col items-center">
+                <div class="grid-2-col items-center" style="grid-template-columns: 65% 35%;">
                     <div class="tab-text-content">
                         <h3>Ventas, Aseguradoras y Convenios</h3>
-                        <p>Facilite la gestión comercial, presupuestos quirúrgicos y convenios corporativos con aseguradoras nacionales.</p>
+                        <p>Impulse la eficiencia de los servicios quirúrgicos con herramientas para generar presupuestos, administrar paquetes quirúrgicos y controlar el consumo de insumos en tiempo real.</p>
                         <ul class="module-bullets">
-                            <li><i class="fa-solid fa-check"></i> <strong>CRM Comercial:</strong> Seguimiento a prospectos y paquetes de salud programados.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Cotizaciones Hospitalarias:</strong> Arme presupuestos de cirugías parametrizados al instante.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Convenios y Aseguradoras:</strong> Coaseguros, tabuladores médicos y deducción automática de pólizas.</li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Control de Paquetes:</strong> Configuración de paquetes clínicos personalizados con seguimiento de consumos en tiempo real, cálculo de excedentes y administración automática de cargos adicionales por medicamentos, insumos y procedimientos no incluidos.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Presupuestos:</strong> Creación de presupuestos integrada con el catálogo de productos y precios, permitiendo conocer en tiempo real la utilidad bruta estimada de cada producto incluido en el presupuesto.</span></li>
                         </ul>
                     </div>
                     <div class="tab-visual-content text-center">
@@ -98,15 +110,15 @@
             </div>
 
             <!-- RH -->
-            <div class="tab-pane" id="rh">
+            <!-- <div class="tab-pane" id="rh">
                 <div class="grid-2-col items-center">
                     <div class="tab-text-content">
                         <h3>Administración de Personal Médico y Administrativo</h3>
                         <p>Coordine turnos, asistencias y pagos a todo el personal hospitalario desde un sistema centralizado.</p>
                         <ul class="module-bullets">
-                            <li><i class="fa-solid fa-check"></i> <strong>Expediente de Personal:</strong> Credenciales médicas, especialidades e historial.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Control de Asistencias y Turnos:</strong> Relojes checadores integrados para roles complejos.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Nómina y Evaluaciones:</strong> Pago automatizado de incidencias, bonos y evaluaciones operativas.</li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Expediente de Personal:</strong> Credenciales médicas, especialidades e historial.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Control de Asistencias y Turnos:</strong> Relojes checadores integrados para roles complejos.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Nómina y Evaluaciones:</strong> Pago automatizado de incidencias, bonos y evaluaciones operativas.</span></li>
                         </ul>
                     </div>
                     <div class="tab-visual-content text-center">
@@ -116,19 +128,21 @@
                         </div>
                     </div>
                 </div>
-            </div>
+            </div> -->
 
             <!-- Inventarios -->
             <div class="tab-pane" id="inventarios">
-                <div class="grid-2-col items-center">
+                <div class="grid-2-col items-center" style="grid-template-columns: 65% 35%;">
                     <div class="tab-text-content">
-                        <h3>Farmacia y Almacén con Trazabilidad Total</h3>
-                        <p>Evite pérdidas de inventario por caducidades e integre la farmacia central y de pisos clínicos.</p>
+                        <h3>Farmacia Hospitalaria y Almacén con Trazabilidad Total</h3>
+                        <p>Gestione de forma eficiente los inventarios farmacéuticos con monitoreo de fechas de caducidad e integración en tiempo real de la farmacia central y las unidades de hospitalización, asegurando la trazabilidad de los medicamentos e insumos.</p>
                         <ul class="module-bullets">
-                            <li><i class="fa-solid fa-check"></i> <strong>Múltiples Almacenes:</strong> Control de stock en farmacia central, quirófanos y urgencias.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Lotes y Caducidades:</strong> Alertas visuales automáticas antes de que expiren insumos.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Compras Automáticas:</strong> Sugerencias de reabastecimiento en base a máximos y mínimos.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Trazabilidad:</strong> Sepa exactamente qué lote de medicamento se aplicó a qué paciente y quién lo autorizó.</li>
+                               <li><i class="fa-solid fa-check"></i> <span><strong>Trazabilidad:</strong> Garantice la trazabilidad completa de los medicamentos, identificando el lote administrado a cada paciente, el profesional que autorizó su uso y el momento de su aplicación.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Múltiples Almacenes:</strong> Administre el stock de medicamentos e insumos clínicos desde una plataforma unificada, integrando la farmacia central, los quirófanos y el servicio de urgencias para optimizar la operación hospitalaria.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Lotes y Caducidades:</strong> Monitoreo continuo con alertas visuales de caducidad para garantizar el uso oportuno de medicamentos e insumos, minimizando mermas y costos operativos.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Kardex:</strong> Obtenga trazabilidad total de medicamentos, insumos y materiales clínicos mediante un Kardex inteligente que registra cada entrada, salida, devolución, transferencia y ajuste de inventario en tiempo real, proporcionando información confiable para auditorías, control de costos y toma de decisiones.</span></li>
+                           <li><i class="fa-solid fa-check"></i> <span><strong>Ubicaciones:</strong> Administre el inventario por almacén, farmacia, quirófano, servicio clínico, piso o ubicación física específica, permitiendo localizar rápidamente cada medicamento o insumo, optimizar el abastecimiento y reducir tiempos de búsqueda.</span></li>
+                         
                         </ul>
                     </div>
                     <div class="tab-visual-content text-center">
@@ -147,9 +161,9 @@
                         <h3>Servicios Hospitalarios Auxiliares</h3>
                         <p>Integre laboratorios, radiologías y banco de sangre en un flujo de información sin costuras.</p>
                         <ul class="module-bullets">
-                            <li><i class="fa-solid fa-check"></i> <strong>Laboratorio Clínico:</strong> Envío de órdenes de laboratorio e impresión de resultados.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Imagenología y Rayos X:</strong> PACS integrado para visualizar radiografías, ultrasonidos y tomografías directamente desde el expediente.</li>
-                            <li><i class="fa-solid fa-check"></i> <strong>Patología y Banco de Sangre:</strong> Solicitudes y custodia de plasma con estricto control de compatibilidad.</li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Laboratorio Clínico:</strong> Gestión integral de estudios de laboratorio con integración para laboratorios internos y subrogados, permitiendo la consulta de resultados directamente desde el Expediente Clínico Electrónico.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Imagenología y Rayos X:</strong> Integración con servidores PACS mediante enlaces seguros para visualizar estudios de imagenología (radiografías, ultrasonidos, tomografías y resonancias magnéticas) directamente desde el Expediente Clínico Electrónico, sin necesidad de cambiar de plataforma.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Patología y Banco de Sangre:</strong> Gestión de solicitudes y custodia de hemocomponentes con control estricto de compatibilidad, garantizando la seguridad del paciente y la trazabilidad durante todo el proceso transfusional.</span></li>
                         </ul>
                     </div>
                     <div class="tab-visual-content text-center">
@@ -180,7 +194,8 @@
                 <h3>Inteligencia Artificial Médica</h3>
             </div>
             <p>
-                Asistente médico impulsado por IA para la generación automática de notas clínicas a partir de dictado por voz, sugerencias de recetas inteligentes basadas en el historial del paciente, codificación automática CIE-10 y apoyo cognitivo para decisiones clínicas.
+                Asistente Clínico Inteligente impulsado por IA que agiliza la codificación automática CIE-10 y apoya al personal de enfermería mediante la interpretación de las indicaciones médicas para facilitar el registro seguro y eficiente de la administración de medicamentos.
+                <!-- Asistente médico impulsado por IA para la generación automática de notas clínicas a partir de dictado por voz, sugerencias de recetas inteligentes basadas en el historial del paciente, codificación automática CIE-10 y apoyo cognitivo para decisiones clínicas. -->
             </p>
         </div>
 
@@ -191,7 +206,7 @@
                 <h3>Inteligencia de Negocios (BI)</h3>
             </div>
             <p>
-                Tome el control gerencial. Dashboards interactivos actualizados en tiempo real con KPIs hospitalarios clave: ocupación de camas, ingresos promedio por paciente, margen de farmacia y velocidad de atención en urgencias. Reportes ejecutivos exportables.
+                Tome el control gerencial. Dashboards interactivos actualizados en tiempo real con KPIs hospitalarios clave: ocupación de camas, ingresos promedio por paciente, margen de farmacia. Reportes ejecutivos exportables.
             </p>
         </div>
 
@@ -202,7 +217,7 @@
                 <h3>Movilidad Total (SaaS Cloud/Híbrido)</h3>
             </div>
             <p>
-                Acceda a su hospital desde cualquier lugar. Compatible con tablets, celulares Android e iOS, y sistemas de escritorio (Windows/Mac). Perfecto para médicos que necesitan consultar expedientes o autorizar altas mientras están fuera de la clínica.
+                Acceda a su hospital desde cualquier lugar. Compatible con tablets, celulares Android e iOS, y sistemas de escritorio Windows/Mac(Parallels). Perfecto para médicos que necesitan consultar expedientes o autorizar altas mientras están fuera de la clínica.
             </p>
         </div>
 
@@ -213,7 +228,7 @@
                 <h3>Integraciones Avanzadas</h3>
             </div>
             <p>
-                Conecte HistoMedic con alertas automáticas de WhatsApp y correo para confirmar citas. Integración con equipos de laboratorio biomédicos, sistemas de facturación del SAT y pasarelas de pago electrónico para mayor comodidad del paciente.
+                Potencie la comunicación con sus pacientes mediante el envío automático de recordatorios y confirmaciones de citas por WhatsApp y correo electrónico. Además, integre HistoMedic con los servicios de facturación electrónica del SAT para la emisión y distribución automática de comprobantes fiscales.
             </p>
         </div>
     </div>
@@ -223,8 +238,9 @@
 <section id="especialidades" class="specialties-section section-padding bg-light">
     <div class="container text-center max-w-800">
         <span class="section-badge badge-accent">Compatibilidad Multidisciplinaria</span>
-        <h2>Adaptado a Especialidades Médicas</h2>
-        <p class="section-subtitle">Formularios de expediente, notas de evolución y mediciones clínicas configuradas según la especialidad del médico.</p>
+        <h2>Especialidades Médicas</h2>
+        <p class="section-subtitle">En el día a día en la operación, múltiples especialistas que realizan cirugías y otras especialidades de consulta, han encontrado en Histomedic, los modulos necesarios
+            para cumplir con la normatividad vigente. Entre las especialidades que han usado el sistema en Clínicas y Hospitales se mencionan:</p>
     </div>
     
     <div class="container grid-3-col specialties-grid">
@@ -235,7 +251,7 @@
             </div>
             <div class="specialty-info-box">
                 <h4>Cardiología</h4>
-                <p>Expediente clínico adaptado con gráficas de signos, electrocardiogramas y seguimiento cardiovascular completo.</p>
+                <p>Expediente clínico con gráficas de signos, archivos digitalizados de electrocardiogramas, ecocardiogramas.</p>
             </div>
         </div>
 
@@ -257,7 +273,7 @@
             </div>
             <div class="specialty-info-box">
                 <h4>Ginecología y Obstetricia</h4>
-                <p>Historial obstétrico (Gesta, Para, Abortos, Cesáreas), control de embarazo semana a semana e imágenes PACS.</p>
+                <p>Historial obstétrico (Gesta, Para, Abortos, Cesáreas), control de embarazo semana a semana e imágenes PACS*.</p>
             </div>
         </div>
 
@@ -268,7 +284,7 @@
             </div>
             <div class="specialty-info-box">
                 <h4>Traumatología</h4>
-                <p>Registro visual de lesiones óseas, notas de procedimientos ortopédicos e integración con estudios PACS/DICOM.</p>
+                <p>Registro visual de lesiones óseas, notas de procedimientos ortopédicos e integración con estudios PACS/DICOM*.</p>
             </div>
         </div>
 
@@ -279,7 +295,7 @@
             </div>
             <div class="specialty-info-box">
                 <h4>Oftalmología</h4>
-                <p>Cálculo rápido de agudeza visual, prescripción de lentes y notas pre y post-quirúrgicas oftalmológicas.</p>
+                <p>Notas pre y post-quirúrgicas oftalmológicas.</p>
             </div>
         </div>
 
@@ -290,7 +306,7 @@
             </div>
             <div class="specialty-info-box">
                 <h4>Odontología</h4>
-                <p>Odontograma digital e interactivo en tiempo real, presupuestos estéticos y expediente dental integral.</p>
+                <p>Odontograma digital y expediente dental integral.</p>
             </div>
         </div>
 
@@ -301,7 +317,7 @@
             </div>
             <div class="specialty-info-box">
                 <h4>Medicina General</h4>
-                <p>Notas SOAP y de evolución ágiles, recetas electrónicas encriptadas y catálogos CIE-10/CIE-11 integrados.</p>
+                <p>Notas de evolución ágiles, recetas y catálogos CIE-10 integrados con IA.</p>
             </div>
         </div>
 
@@ -312,7 +328,7 @@
             </div>
             <div class="specialty-info-box">
                 <h4>Hospitalización</h4>
-                <p>Control de camas censables, bitácora de enfermería e indicaciones médicas enlazadas a inventario de farmacia.</p>
+                <p>Hoja de enfermería, control de camas censables, bitácora de enfermería e indicaciones médicas enlazadas.</p>
             </div>
         </div>
 
@@ -323,7 +339,7 @@
             </div>
             <div class="specialty-info-box">
                 <h4>Clínicas Especializadas</h4>
-                <p>Configuraciones de múltiples consultorios, cajas de cobro independientes y convenios con aseguradoras nacionales.</p>
+                <p>Configuraciones de múltiples consultorios, agendas, cajas de cobro y módulos para la atención al paciente.</p>
             </div>
         </div>
     </div>
@@ -333,6 +349,6 @@
 <section class="pricing-cta-box text-center section-padding" style="padding: 40px 0;">
     <div class="container">
         <h3 style="margin-bottom: 15px;">¿Tiene necesidades especiales en su clínica?</h3>
-        <a href="index.php?route=contacto" class="btn btn-primary btn-large">Platicar con un Especialista</a>
+        <a href="index.php?route=contacto" class="btn btn-primary btn-large">Cuentanos</a>
     </div>
 </section>

@@ -4,15 +4,15 @@
         <div class="row">
             <div class="col-lg-12">
                 <div class="hero-content">
-                    <span class="badge badge-accent fade-in-up">Tecnología Médica Avanzada</span>
+                    <span style="text-shadow: 0 1px 2px rgb(0 0 0 / 50%);color: #f1ab76 !important;" class="badge badge-accent fade-in-up">Tecnología Médica Avanzada</span>
                     <h1 class="hero-title fade-in-up">HistoMedic</h1>
-                    <h2 class="hero-subtitle fade-in-up">Sistema Integral para la Administración Hospitalaria</h2>
-                    <p class="hero-description fade-in-up">
+                    <h2 class="hero-subtitle fade-in-up" style="text-shadow: 0 1px 2px rgb(0 0 0 / 50%);" >Sistema de Gestión Hospitalaria</h2>
+                    <p class="hero-description fade-in-up" style="text-shadow: 0 1px 2px rgb(0 0 0 / 50%);">
                         Optimice y automatice la operación clínica y administrativa de su clínica u hospital con la plataforma líder que conecta expedientes, inventarios y caja en tiempo real.
                     </p>
                     <div class="hero-actions fade-in-up">
-                        <a href="index.php?route=contacto" class="btn btn-primary btn-large">Agendar Demo <i class="fa-solid fa-chevron-right"></i></a>
-                        <a href="index.php?route=planes" class="btn btn-outline btn-large" style="color: white; border-color: white;">Cotizar Plan</a>
+                        <a href="index.php?route=contacto" class="btn btn-primary btn-large">Agendar Presentación en Vivo <i class="fa-solid fa-chevron-right"></i></a>
+                        <a href="index.php?route=planes" class="btn btn-outline btn-large" style="color: white; border-color: white;">Precios</a>
                     </div>
                 </div>
             </div>
@@ -32,7 +32,7 @@
                     </div>
                     <div class="feature-box-info">
                         <h4>Expediente Clínico</h4>
-                        <p style="margin: 0; font-size: 0.8rem; color: rgba(255,255,255,0.85);">Expediente digital completo bajo NOM-024-SSA3 y NOM-004-SSA3.</p>
+                        <p style="margin: 0; font-size: 0.8rem; color: rgba(255,255,255,0.85);">Expediente digital completo bajo la NOM-004-SSA3-2012.</p>
                     </div>
                 </div>
             </div>
@@ -52,22 +52,30 @@
                     <span>Lunes - Viernes</span>
                     <span>9:00 am - 6:00 pm</span>
                 </div>
-                <div class="custom-info">
+                <!-- <div class="custom-info">
                     <span>Sábados</span>
                     <span>9:00 am - 1:00 pm</span>
-                </div>
+                </div> -->
             </div>
             
             <!-- Box 4 -->
             <div class="box-four reveal">
-                <a href="tel:+525551234567">
+                <a href="tel:+527714145162">
                     <div class="feature-box">
                         <div class="feature-box-icon">
                             <i class="fa-solid fa-phone-volume"></i>
                         </div>
                         <div class="feature-box-info">
                             <label>Contacto de Ventas</label>
-                            <strong>(55) 5123-4567</strong>
+                            <strong>(771) 414 51 62</strong>
+                        </div>
+                    </div>
+                </a>
+                <a href="tel:+5277170918042">
+                    <div class="feature-box">
+                        
+                        <div class="feature-box-info">
+                            <strong>(771) 709 18 04</strong>
                         </div>
                     </div>
                 </a>
@@ -147,6 +155,6 @@
     <div class="container max-w-800">
         <h2>Lleve su institución médica al siguiente nivel</h2>
         <p style="color: var(--color-dark-muted); margin-bottom: 25px;">Agende una demo gratuita y personalizada hoy mismo. Nuestros ingenieros le guiarán en el proceso.</p>
-        <a href="index.php?route=contacto" class="btn btn-primary btn-large">Agendar Demo Gratuita <i class="fa-solid fa-calendar-days"></i></a>
+        <a href="index.php?route=contacto" class="btn btn-primary btn-large">Agendar Presentación en Vivo <i class="fa-solid fa-calendar-days"></i></a>
     </div>
 </section>

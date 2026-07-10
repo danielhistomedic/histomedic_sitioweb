@@ -75,7 +75,7 @@
             <span><i class="fa-solid fa-check text-green"></i> Configuración inicial</span>
         </div>
         <div class="pricing-cta-box" style="margin-top: 30px;">
-            <a href="index.php?route=contacto" class="btn btn-primary btn-large">Cotizar Plan Ahora</a>
+            <a href="index.php?route=contacto" class="btn btn-primary btn-large">Precios</a>
         </div>
     </div>
 </section>
@@ -118,7 +118,7 @@
                 <i class="fa-solid fa-chevron-down"></i>
             </button>
             <div class="faq-answer">
-                <p>Totalmente. HistoMedic cumple al 100% con la norma oficial mexicana <strong>NOM-024-SSA3-2012</strong> de sistemas de información de registro electrónico para la salud y la <strong>NOM-004-SSA3-2012</strong> de expedientes clínicos, asegurando validez jurídica en las firmas electrónicas y en el almacenamiento de notas médicas.</p>
+                <p>Totalmente. HistoMedic cumple al 100% con la norma oficial mexicana <strong>NOM-004-SSA3-2012</strong> de sistemas de información de registro electrónico para la salud y la <strong>NOM-004-SSA3-2012</strong> de expedientes clínicos, asegurando validez jurídica en las firmas electrónicas y en el almacenamiento de notas médicas.</p>
             </div>
         </div>
 

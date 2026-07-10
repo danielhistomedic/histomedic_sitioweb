@@ -137,7 +137,8 @@
             <div class="benefit-card reveal">
                 <div class="benefit-icon"><i class="fa-solid fa-phone-volume"></i></div>
                 <h3>Línea Telefónica</h3>
-                <p><a href="tel:+525551234567" style="color: inherit; text-decoration: none; font-weight: 600;">(55) 5123-4567</a></p>
+                <p><a href="tel:+527714145162" style="color: inherit; text-decoration: none; font-weight: 600;">771 414 5162</a></p>
+                <p><a href="tel:+527717091804" style="color: inherit; text-decoration: none; font-weight: 600;">771 709 1804</a></p>
             </div>
             
             <div class="benefit-card reveal">
@@ -148,8 +149,8 @@
             
             <div class="benefit-card reveal">
                 <div class="benefit-icon"><i class="fa-solid fa-envelope"></i></div>
-                <h3>Soporte Técnico</h3>
-                <p><a href="mailto:info@histomedic.com" style="color: inherit; text-decoration: none; font-weight: 600;">info@histomedic.com</a></p>
+                <h3>Soporte Sistema</h3>
+                <p><a href="mailto:soporte@histomedic.com" style="color: inherit; text-decoration: none; font-weight: 600;">soporte@histomedic.com</a></p>
             </div>
         </div>
     </div>

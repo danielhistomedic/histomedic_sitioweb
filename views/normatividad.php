@@ -16,14 +16,14 @@
             <div class="compliance-item">
                 <div class="comp-icon"><i class="fa-solid fa-clipboard-check"></i></div>
                 <div>
-                    <h4>NOM-004-SSA3 (Expediente Clínico)</h4>
-                    <p>Estructura obligatoria de notas médicas, firmas y resguardo de la información del paciente.</p>
+                    <h4>NOM-004-SSA3-2012</h4>
+                    <p>Del expediente clínico.</p>
                 </div>
             </div>
             <div class="compliance-item">
                 <div class="comp-icon"><i class="fa-solid fa-server"></i></div>
                 <div>
-                    <h4>NOM-024-SSA3 (Sistemas de Información de Salud)</h4>
+                    <h4>NOM-004-SSA3-2012 (Expediente Clínico)</h4>
                     <p>Interoperabilidad, seguridad física e informática para sistemas que manejan datos de salud.</p>
                 </div>
             </div>

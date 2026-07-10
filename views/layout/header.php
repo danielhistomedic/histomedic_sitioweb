@@ -12,10 +12,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     
     <!-- FontAwesome for medical and tech icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> -->
+    <link rel="stylesheet" href="public/font-awesome/css/all.min.css">
+
     <!-- Custom Style Sheet -->
-    <link rel="stylesheet" href="public/css/style.css">
+    <link rel="stylesheet" href="public/css/style.css?v=<?php echo file_exists(__DIR__ . '/../../public/css/style.css') ? filemtime(__DIR__ . '/../../public/css/style.css') : time(); ?>">
 </head>
 <body class="loading-active">
     <!-- HistoMedic Preloader -->
@@ -36,10 +37,10 @@
     <!-- Top Bar / Emergency / Quick Contact (Porto Medical Style) -->
     <div class="top-bar">
         <div class="container top-bar-content">
-            <span class="top-info"><i class="fa-solid fa-location-dot"></i> Av. de los Insurgentes Sur 1457, CDMX</span>
-            <span class="top-info"><i class="fa-brands fa-whatsapp"></i> <a href="tel:+525551234567">+52 (55) 5123-4567</a></span>
-            <span class="top-info"><i class="fa-regular fa-envelope"></i> <a href="mailto:ventas@histomedic.com">ventas@histomedic.com</a></span>
-            <span class="top-badge"><i class="fa-solid fa-shield-halved"></i> NOM-024-SSA3</span>
+            <span class="top-info"><i class="fa-solid fa-location-dot"></i> Pachuca de Soto, Hidalgo.</span>
+            <span class="top-info"><i class="fa-brands fa-whatsapp"></i> <a href="tel:+527714145162">+52 771 414 5162</a></span>
+            <span class="top-info"><i class="fa-regular fa-envelope"></i> <a href="mailto:contacto@histomedic.mx">contacto@histomedic.mx</a></span>
+            <span class="top-badge"><i class="fa-solid fa-shield-halved"></i> NOM-012-SSA3-2012</span>
         </div>
     </div>
 
@@ -72,7 +73,7 @@
             <!-- Header Action Buttons -->
             <div class="header-ctas">
                 <a href="index.php?route=contacto" class="btn btn-outline">Solicitar demo</a>
-                <a href="index.php?route=contacto" class="btn btn-primary">Cotizar ahora</a>
+                <a href="index.php?route=contacto" class="btn btn-primary">Precios</a>
             </div>
         </div>
     </header>
