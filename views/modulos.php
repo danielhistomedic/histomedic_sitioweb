@@ -89,7 +89,7 @@
                         <p>Optimice la facturación, los flujos de estados de cuenta de los pacientes de su hospital sin esfuerzo.</p>
                         <ul class="module-bullets">
                             <li><i class="fa-solid fa-check"></i> <span><strong>Caja y Facturación CFDI 4.0:</strong> Facturación en tiempo real de la cuenta del paciente, permitiendo cobros parciales o finales, con integración automática a los estados de cuenta y cortes de caja.</span></li>
-                            <li><i class="fa-solid fa-check"></i> <span><strong>Estados de Cuenta:</strong> Gestión integral de la cuenta del paciente con actualización en tiempo real de consumos, cargos, pagos y saldo disponible.</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span><strong>Estados de Cuenta Pacientes:</strong> Gestión integral de la cuenta del paciente con actualización en tiempo real de consumos, cargos, pagos y saldo disponible.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Concentrado de Ingresos:</strong> Gestión integral de caja con herramientas para cortes de caja y corte Z, control de ingresos, administración de estados de cuenta y reportes de utilidad bruta por cliente, cuenta o período.</span></li>
                             <li><i class="fa-solid fa-check"></i> <span><strong>Control de Almacén:</strong> Optimice la logística hospitalaria mediante una administración inteligente de almacenes y subalmacenes, con control en tiempo real de inventarios, distribución eficiente y trazabilidad de medicamentos, insumos y materiales utilizados en la atención del paciente.</span></li>
                             

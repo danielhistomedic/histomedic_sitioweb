@@ -17,16 +17,34 @@ class LeadController {
         // Set response headers
         header('Content-Type: application/json; charset=utf-8');
 
-        // Capture and sanitize input
-        $nombre = filter_input(INPUT_POST, 'nombre', FILTER_SANITIZE_SPECIAL_CHARS);
-        $empresa = filter_input(INPUT_POST, 'empresa', FILTER_SANITIZE_SPECIAL_CHARS);
-        $cargo = filter_input(INPUT_POST, 'cargo', FILTER_SANITIZE_SPECIAL_CHARS);
-        $ciudad = filter_input(INPUT_POST, 'ciudad', FILTER_SANITIZE_SPECIAL_CHARS);
-        $telefono = filter_input(INPUT_POST, 'telefono', FILTER_SANITIZE_SPECIAL_CHARS);
-        $correo = filter_input(INPUT_POST, 'correo', FILTER_VALIDATE_EMAIL);
-        $camas = filter_input(INPUT_POST, 'camas', FILTER_VALIDATE_INT);
-        $mensaje = filter_input(INPUT_POST, 'mensaje', FILTER_SANITIZE_SPECIAL_CHARS);
-        $tipo_solicitud = filter_input(INPUT_POST, 'tipo_solicitud', FILTER_SANITIZE_SPECIAL_CHARS) ?? 'contacto';
+        // 1. CSRF Token Verification
+        $csrfToken = $_POST['csrf_token'] ?? null;
+        if (empty($csrfToken) || $csrfToken !== ($_SESSION['csrf_token'] ?? '')) {
+            echo json_encode(['success' => false, 'message' => 'Error de seguridad: Petición inválida o expirada. Por favor, recargue la página.']);
+            return;
+        }
+
+        // 2. Honeypot Spam Bot Verification
+        $honeypot = $_POST['website'] ?? null;
+        if (!empty($honeypot)) {
+            // Silently drop spam submissions but return fake success to prevent bot retry
+            echo json_encode([
+                'success' => true, 
+                'message' => '¡Muchas gracias! Su solicitud ha sido registrada correctamente. Un asesor de HistoMedic se comunicará con usted a la brevedad.'
+            ]);
+            return;
+        }
+
+        // Capture input (Raw, since we use parameterized queries with PDO)
+        $nombre = $_POST['nombre'] ?? null;
+        $empresa = $_POST['empresa'] ?? null;
+        $cargo = $_POST['cargo'] ?? null;
+        $ciudad = $_POST['ciudad'] ?? null;
+        $telefono = $_POST['telefono'] ?? null;
+        $correo = filter_var($_POST['correo'] ?? null, FILTER_VALIDATE_EMAIL);
+        $camas = filter_var($_POST['camas'] ?? null, FILTER_VALIDATE_INT);
+        $mensaje = $_POST['mensaje'] ?? null;
+        $tipo_solicitud = $_POST['tipo_solicitud'] ?? 'contacto';
 
         // Validations
         $errors = [];
@@ -47,15 +65,15 @@ class LeadController {
         // Save to Database
         $leadModel = new LeadModel();
         $data = [
-            'nombre' => trim($nombre),
-            'empresa' => trim($empresa),
-            'cargo' => trim($cargo),
-            'ciudad' => trim($ciudad),
-            'telefono' => trim($telefono),
-            'correo' => trim($correo),
+            'nombre' => trim($nombre ?? ''),
+            'empresa' => trim($empresa ?? ''),
+            'cargo' => trim($cargo ?? ''),
+            'ciudad' => trim($ciudad ?? ''),
+            'telefono' => trim($telefono ?? ''),
+            'correo' => trim($correo ?? ''),
             'camas' => (int)$camas,
-            'mensaje' => trim($mensaje),
-            'tipo_solicitud' => trim($tipo_solicitud)
+            'mensaje' => trim($mensaje ?? ''),
+            'tipo_solicitud' => trim($tipo_solicitud ?? '')
         ];
 
         $insertId = $leadModel->save($data);

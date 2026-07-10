@@ -33,6 +33,15 @@
                 <form id="leadForm" novalidate>
                     <!-- Hidden field to specify action origin -->
                     <input type="hidden" name="tipo_solicitud" id="tipoSolicitud" value="demostracion">
+                    
+                    <!-- CSRF Token -->
+                    <input type="hidden" name="csrf_token" value="<?php echo $_SESSION['csrf_token'] ?? ''; ?>">
+
+                    <!-- Honeypot Field (Antispam) -->
+                    <div style="display: none !important;">
+                        <label for="website">Leave this field blank</label>
+                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
 
                     <div class="form-grid">
                         <!-- Nombre -->
