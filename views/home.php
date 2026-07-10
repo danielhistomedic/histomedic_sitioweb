@@ -4,10 +4,10 @@
         <div class="row">
             <div class="col-lg-12">
                 <div class="hero-content">
-                    <span style="text-shadow: 0 1px 2px rgb(0 0 0 / 50%);color: #f1ab76 !important;" class="badge badge-accent fade-in-up">Tecnología Médica Avanzada</span>
+                    <span class="badge badge-accent fade-in-up">Tecnología Médica Avanzada</span>
                     <h1 class="hero-title fade-in-up">HistoMedic</h1>
-                    <h2 class="hero-subtitle fade-in-up" style="text-shadow: 0 1px 2px rgb(0 0 0 / 50%);" >Sistema de Gestión Hospitalaria</h2>
-                    <p class="hero-description fade-in-up" style="text-shadow: 0 1px 2px rgb(0 0 0 / 50%);">
+                    <h2 class="hero-subtitle fade-in-up">Sistema de Gestión Hospitalaria</h2>
+                    <p class="hero-description fade-in-up">
                         Optimice y automatice la operación clínica y administrativa de su clínica u hospital con la plataforma líder que conecta expedientes, inventarios y caja en tiempo real.
                     </p>
                     <div class="hero-actions fade-in-up">

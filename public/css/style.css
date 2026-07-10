@@ -423,8 +423,8 @@ p {
 /* Hero / Slider Section */
 .hero-section {
     position: relative;
-    /* background-image: linear-gradient(rgba(33, 37, 41, 0.45), rgba(33, 37, 41, 0.45)), url('../images/hero-medical-bg.png'); */
-    background-image: linear-gradient(rgb(0 46 93 / 45%), rgb(0 46 93 / 45%)), url(../images/hero-medical-bg.png);
+    /* Rich left-to-right gradient overlay to naturally highlight text elements on top of the bright image background */
+    background-image: linear-gradient(to right, rgba(0, 32, 70, 0.85) 0%, rgba(0, 46, 93, 0.65) 50%, rgba(0, 46, 93, 0.3) 100%), url(../images/hero-medical-bg.png);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -445,8 +445,18 @@ p {
 }
 
 .hero-section .badge-accent {
-    background-color: var(--color-primary);
-    color: var(--color-white);
+    background-color: rgba(229, 90, 0, 0.28) !important;
+    color: #ff9e59 !important;
+    border: 1px solid rgba(229, 90, 0, 0.55) !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    padding: 6px 14px;
+    border-radius: var(--border-radius-sm);
+    display: inline-block;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+    letter-spacing: 1px;
 }
 
 .hero-title {
@@ -459,22 +469,25 @@ p {
     margin-bottom: 8px;
     line-height: 1.1;
     text-transform: uppercase;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55), 0 1px 3px rgba(0, 0, 0, 0.4);
 }
 
 .hero-subtitle {
     font-size: 1.25rem;
-    font-weight: 600;
-    color: var(--color-tertiary);
+    font-weight: 700;
+    color: #4fc3f7; /* High contrast cyan for premium feel and legibility */
     margin-bottom: 15px;
     text-transform: uppercase;
-    letter-spacing: 1px;
+    letter-spacing: 1.5px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6), 0 1px 3px rgba(0, 0, 0, 0.5);
 }
 
 .hero-description {
-    font-size: 0.95rem;
-    color: #e2e8f0;
+    font-size: 1rem;
+    color: #ffffff; /* Pure white for high legibility */
     margin-bottom: 25px;
-    line-height: 1.6;
+    line-height: 1.65;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65), 0 1px 3px rgba(0, 0, 0, 0.45);
 }
 
 .hero-actions {
@@ -1898,8 +1911,7 @@ p {
 
 /* Badge Accents & Section Badges */
 .badge-accent,
-.section-badge,
-.hero-section .badge-accent {
+.section-badge {
     background-color: var(--color-accent-orange-light) !important;
     color: var(--color-accent-orange) !important;
     border: 1px solid rgba(229, 90, 0, 0.15);

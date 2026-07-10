@@ -62,7 +62,7 @@
             <nav class="nav-menu" id="navMenu">
                 <ul>
                     <li><a href="index.php?route=home" class="<?php echo ($currentRoute === 'home') ? 'active' : ''; ?>">Inicio</a></li>
-                    <li><a href="index.php?route=plataforma" class="<?php echo ($currentRoute === 'plataforma') ? 'active' : ''; ?>">Plataforma</a></li>
+                    <!-- <li><a href="index.php?route=plataforma" class="<?php echo ($currentRoute === 'plataforma') ? 'active' : ''; ?>">Plataforma</a></li> -->
                     <li><a href="index.php?route=modulos" class="<?php echo ($currentRoute === 'modulos') ? 'active' : ''; ?>">Módulos</a></li>
                     <li><a href="index.php?route=normatividad" class="<?php echo ($currentRoute === 'normatividad') ? 'active' : ''; ?>">Normatividad</a></li>
                     <li><a href="index.php?route=planes" class="<?php echo ($currentRoute === 'planes') ? 'active' : ''; ?>">Planes</a></li>
@@ -72,7 +72,7 @@
 
             <!-- Header Action Buttons -->
             <div class="header-ctas">
-                <a href="index.php?route=contacto" class="btn btn-outline">Solicitar demo</a>
+                <a href="index.php?route=contacto" class="btn btn-outline">Agendar Demostración</a>
                 <a href="index.php?route=contacto" class="btn btn-primary">Precios</a>
             </div>
         </div>

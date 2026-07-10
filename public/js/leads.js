@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
             errEl: document.getElementById('err-camas'),
             validate: val => {
                 const num = parseInt(val, 10);
-                return (!isNaN(num) && num >= 0) ? '' : 'Ingrese el número de camas (0 o más).';
+                return (!isNaN(num) && num >= 1) ? '' : 'Ingrese el número de camas (1 o más).';
             }
         },
         mensaje: {
@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
         btn.addEventListener('click', () => {
             const planNameAttr = btn.closest('tr')?.querySelector('.plan-name')?.textContent || '';
             const bedsAttr = btn.closest('tr')?.querySelectorAll('td')[1]?.textContent || '';
-            
+
             const txtArea = document.getElementById('mensaje');
             const camasInput = document.getElementById('camas');
             const tipoSolicitud = document.getElementById('tipoSolicitud');
@@ -124,22 +124,22 @@ document.addEventListener('DOMContentLoaded', () => {
             if (planNameAttr) {
                 tipoSolicitud.value = "cotizacion";
                 txtArea.value = `Deseo cotizar el Plan ${planNameAttr.replace('Más Popular', '').trim()} para mi clínica.`;
-                
+
                 // Parse beds
                 const cleanBeds = bedsAttr.split('–')[0].split(' ')[0].trim();
                 if (!isNaN(parseInt(cleanBeds))) {
                     camasInput.value = parseInt(cleanBeds);
                 }
-                
+
                 // Trigger visual update
                 validateField(fields.mensaje);
                 validateField(fields.camas);
-                
+
                 // Update submit button text
                 submitBtnText.textContent = "Solicitar Cotización";
             } else {
                 tipoSolicitud.value = "demostracion";
-                submitBtnText.textContent = "Solicitar Demostración";
+                submitBtnText.textContent = "Agendar Demostración";
             }
         });
     });
@@ -173,36 +173,36 @@ document.addEventListener('DOMContentLoaded', () => {
             method: 'POST',
             body: formData
         })
-        .then(response => {
-            if (!response.ok) {
-                throw new Error('Network response was not ok');
-            }
-            return response.json();
-        })
-        .then(data => {
-            if (data.success) {
-                showToast(data.message, 'success');
-                leadForm.reset();
-                
-                // Remove success validation classes
-                Object.keys(fields).forEach(key => {
-                    const formGroup = fields[key].el.closest('.form-group');
-                    formGroup.classList.remove('success', 'error');
-                });
-            } else {
-                showToast(data.message, 'error');
-            }
-        })
-        .catch(error => {
-            console.error('Error submitting form:', error);
-            showToast('Ocurrió un error de red. Por favor, verifique su conexión e intente nuevamente.', 'error');
-        })
-        .finally(() => {
-            // Restore button state
-            submitBtn.disabled = false;
-            const isDemo = document.getElementById('tipoSolicitud').value === 'demostracion';
-            submitBtnText.textContent = isDemo ? 'Solicitar Demostración' : 'Solicitar Cotización';
-            submitBtnIcon.className = 'fa-solid fa-paper-plane';
-        });
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Network response was not ok');
+                }
+                return response.json();
+            })
+            .then(data => {
+                if (data.success) {
+                    showToast(data.message, 'success');
+                    leadForm.reset();
+
+                    // Remove success validation classes
+                    Object.keys(fields).forEach(key => {
+                        const formGroup = fields[key].el.closest('.form-group');
+                        formGroup.classList.remove('success', 'error');
+                    });
+                } else {
+                    showToast(data.message, 'error');
+                }
+            })
+            .catch(error => {
+                console.error('Error submitting form:', error);
+                showToast('Ocurrió un error de red. Por favor, verifique su conexión e intente nuevamente.', 'error');
+            })
+            .finally(() => {
+                // Restore button state
+                submitBtn.disabled = false;
+                const isDemo = document.getElementById('tipoSolicitud').value === 'demostracion';
+                submitBtnText.textContent = isDemo ? 'Agendar Demostración' : 'Solicitar Cotización';
+                submitBtnIcon.className = 'fa-solid fa-paper-plane';
+            });
     });
 });

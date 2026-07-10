@@ -2,10 +2,10 @@
 <section class="contact-section section-padding" style="min-height: 80vh; display: flex; align-items: center;">
     <div class="container grid-2-col items-center">
         <div class="contact-info reveal">
-            <span class="badge badge-accent">Demo & Cotizaciones</span>
+            <span class="badge badge-accent">Agendar Demostración & Cotizaciones</span>
             <h2>Impulse la transformación digital de su hospital</h2>
             <p>
-                Rellene el formulario para agendar una videollamada demostrativa sin compromiso y obtener una propuesta económica adaptada al número de camas y necesidades específicas de su clínica.
+                Rellene el formulario para agendar una reunión por teams o zoom sin compromiso y obtener una propuesta económica adaptada al número de camas y necesidades específicas de su clínica.
             </p>
             
             <div class="contact-bullets">
@@ -15,11 +15,11 @@
                 </div>
                 <div class="c-bullet">
                     <i class="fa-solid fa-check-double text-green"></i>
-                    <span>Diagnóstico de licenciamiento según número de camas y perfiles.</span>
+                    <span>Diagnóstico de licenciamiento según número de camas.</span>
                 </div>
                 <div class="c-bullet">
                     <i class="fa-solid fa-check-double text-green"></i>
-                    <span>Resolución de dudas técnicas con un arquitecto de software de salud.</span>
+                    <span>Resolución de dudas técnicas.</span>
                 </div>
             </div>
         </div>
@@ -27,8 +27,8 @@
         <!-- Lead Form Card -->
         <div class="contact-form-container reveal">
             <div class="form-card">
-                <h3>Solicitar Demostración</h3>
-                <p>Nuestros asesores se contactarán en menos de 2 horas hábiles.</p>
+                <h3>Agendar Demostración</h3>
+                <p>Nuestros asesores se contactarán lo antes posible.</p>
                 
                 <form id="leadForm" novalidate>
                     <!-- Hidden field to specify action origin -->
@@ -117,7 +117,7 @@
                     </div>
 
                     <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
-                        <span>Solicitar Demostración</span>
+                        <span>Agendar Demostración</span>
                         <i class="fa-solid fa-paper-plane"></i>
                     </button>
                 </form>
@@ -129,15 +129,15 @@
 <!-- Direct Contact Details -->
 <section class="section-padding bg-light text-center">
     <div class="container max-w-800">
-        <span class="section-badge badge-accent">Atención Inmediata</span>
+        <span class="section-badge badge-accent">Atención Personalizada</span>
         <h2>Contacto Telefónico y Corporativo</h2>
-        <p class="section-subtitle">Comuníquese directamente con nuestras oficinas centrales de ventas y soporte técnico.</p>
+        <p class="section-subtitle">Comuníquese directamente con nuestra área de ventas y soporte técnico.</p>
         
         <div class="grid-3-col benefits-grid" style="margin-top: 40px;">
             <div class="benefit-card reveal">
                 <div class="benefit-icon"><i class="fa-solid fa-phone-volume"></i></div>
                 <h3>Línea Telefónica</h3>
-                <p><a href="tel:+527714145162" style="color: inherit; text-decoration: none; font-weight: 600;">771 414 5162</a></p>
+                <p style="margin:0px"><a href="tel:+527714145162" style="color: inherit; text-decoration: none; font-weight: 600;">771 414 5162</a></p>
                 <p><a href="tel:+527717091804" style="color: inherit; text-decoration: none; font-weight: 600;">771 709 1804</a></p>
             </div>
             
