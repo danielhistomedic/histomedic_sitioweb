@@ -82,6 +82,12 @@ switch ($route) {
         $controller->contacto();
         break;
 
+    case 'promocion':
+        require_once __DIR__ . '/controllers/PromotionController.php';
+        $controller = new PromotionController();
+        $controller->handleRequest();
+        break;
+
     case 'privacidad':
         require_once __DIR__ . '/controllers/HomeController.php';
         $controller = new HomeController();

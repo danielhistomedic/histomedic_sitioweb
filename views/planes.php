@@ -10,7 +10,12 @@
         <p>Todos los planes de HistoMedic incluyen el 100 % de las funcionalidades del sistema, sin restricciones de módulos, usuarios o accesos. La única diferencia entre los planes es la capacidad operativa recomendada, basada en el número de camas de la institución para garantizar un rendimiento óptimo.</p>
 
     </div>
- 
+    <div class="container max-w-800 text-center">
+        <section class="pricing-details-box bg-light" aria-labelledby="promociones-2027" style="background-color: var(--color-primary-light); margin-bottom: 25px;">
+            <h3 id="promociones-2027">Promociones HistoMedic 2027</h3>
+            <p>Descarga tu promoción de la lista.</p>
+        </section>
+    </div>
 
     <div class="container table-container reveal">
         <table class="pricing-table">
@@ -28,20 +33,27 @@
                     <td class="plan-name">Clínica Básica</td>
                     <td>1 – 5</td>
                     <td><span class="badge-status status-success">Ilimitados</span></td>
-                                     <td><a href="index.php?route=contacto&plan=Clinica%20Basica" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">$10,000.00</a></td>
+                    <td class="pricing-actions">
+                        <a href="index.php?route=contacto&plan=Clinica%20Basica" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">$10,000.00</a>
+                        <a href="index.php?route=promocion&amp;plan=basica" class="btn btn-secondary pricing-download" aria-label="Descargar promoción de Clínica Básica">Descargar</a>
+                    </td>
                 </tr>
                  <tr class="plan-recommended">
                     <td class="plan-name">Clínica Estándar <span class="badge-rec">Más Popular</span></td>
                     <td>6 – 10</td>
                     <td><span class="badge-status status-success">Ilimitados</span></td>
-                                       <td><a href="index.php?route=contacto&plan=Clinica%20Estandar" class="btn btn-primary" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px; color: white;">$13,000.00</a></td>
+                    <td class="pricing-actions">
+                        <a href="index.php?route=contacto&plan=Clinica%20Estandar" class="btn btn-primary" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px; color: white;">$13,000.00</a>
+                        <a href="index.php?route=promocion&amp;plan=estandar" class="btn btn-secondary pricing-download" aria-label="Descargar promoción de Clínica Estándar">Descargar</a>
+                    </td>
                 </tr>
                 <tr>
                     <td class="plan-name">Clínica Mediana</td>
                     <td>11 – 20</td>
                     <td><span class="badge-status status-success">Ilimitados</span></td>
-                   
-                    <td><a href="index.php?route=contacto&plan=Clinica%20Mediana&camas=20" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">$17,000.00</a></td>
+                    <td>
+                        <a href="index.php?route=contacto&plan=Clinica%20Mediana&camas=20" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">$17,000.00</a>
+                    </td>
                 </tr>
                 <tr>
                     <td class="plan-name">Hospital</td>

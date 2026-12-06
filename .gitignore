@@ -6,3 +6,6 @@
 # Ignorar XAMPP u otros temporales si los hubiera
 .DS_Store
 Thumbs.db
+
+# Respaldos locales de solicitudes de promoción
+/storage/promotion-leads/

@@ -1100,6 +1100,16 @@ p {
     font-weight: 700;
 }
 
+.pricing-actions {
+    white-space: nowrap;
+}
+
+.pricing-download {
+    margin-left: 6px;
+    padding: 4px 10px;
+    font-size: 0.7rem;
+}
+
 .pricing-table tbody tr:hover {
     background-color: #fbfcfd;
 }

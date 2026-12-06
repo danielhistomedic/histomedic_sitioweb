@@ -66,9 +66,14 @@ class HomeController {
     /**
      * Render the Contacto page
      */
-    public function contacto() {
+    public function contacto($promotion = null, $promotionError = '', array $promotionInput = []) {
         $title = "Agendar Demostración y Cotización | HistoMedic";
         $metaDescription = "Póngase en contacto con HistoMedic. Rellene el formulario para agendar una reunión por teams o zoom personalizada y sin compromiso.";
+
+        if ($promotion !== null) {
+            $title = 'Promoción 2027 de ' . $promotion['name'] . ' | HistoMedic';
+            $metaDescription = 'Complete el formulario de contacto para descargar su cotización promocional.';
+        }
         
         require_once __DIR__ . '/../views/layout/header.php';
         require_once __DIR__ . '/../views/contacto.php';
