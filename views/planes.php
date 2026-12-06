@@ -10,72 +10,87 @@
         <p>Todos los planes de HistoMedic incluyen el 100 % de las funcionalidades del sistema, sin restricciones de módulos, usuarios o accesos. La única diferencia entre los planes es la capacidad operativa recomendada, basada en el número de camas de la institución para garantizar un rendimiento óptimo.</p>
 
     </div>
-    <div class="container max-w-800 text-center">
-        <section class="pricing-details-box bg-light" aria-labelledby="promociones-2027" style="background-color: var(--color-primary-light); margin-bottom: 25px;">
-            <h3 id="promociones-2027">Promociones HistoMedic 2027</h3>
-            <p>Descarga tu promoción de la lista.</p>
+    <div class="container">
+        <section class="promotion-banner" aria-labelledby="promociones-2027">
+            <div class="promotion-banner-copy">
+                <h3 id="promociones-2027">Promociones HistoMedic <span>2027</span></h3>
+                <p>Descarga tu promoción de la lista.</p>
+                <p class="promotion-banner-plans">
+                    <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                    Disponible para Clínica Básica y Clínica Estándar
+                </p>
+            </div>
+            <div class="promotion-banner-art" aria-hidden="true">
+                <span class="promotion-banner-document"><i class="fa-solid fa-file-arrow-down"></i></span>
+            </div>
         </section>
     </div>
 
-    <div class="container table-container reveal">
-        <table class="pricing-table">
-            <thead>
-                <tr>
-                    <th>Plan</th>
-                    <th>Camas</th>
-                    <th>Usuarios</th>
-                    <th>Esquema (Mensual)</th>
-                </tr>
-            </thead>
-            <tbody>
-               
-                <tr>
-                    <td class="plan-name">Clínica Básica</td>
-                    <td>1 – 5</td>
-                    <td><span class="badge-status status-success">Ilimitados</span></td>
-                    <td class="pricing-actions">
-                        <a href="index.php?route=contacto&plan=Clinica%20Basica" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">$10,000.00</a>
-                        <a href="index.php?route=promocion&amp;plan=basica" class="btn btn-secondary pricing-download" aria-label="Descargar promoción de Clínica Básica">Descargar</a>
-                    </td>
-                </tr>
-                 <tr class="plan-recommended">
-                    <td class="plan-name">Clínica Estándar <span class="badge-rec">Más Popular</span></td>
-                    <td>6 – 10</td>
-                    <td><span class="badge-status status-success">Ilimitados</span></td>
-                    <td class="pricing-actions">
-                        <a href="index.php?route=contacto&plan=Clinica%20Estandar" class="btn btn-primary" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px; color: white;">$13,000.00</a>
-                        <a href="index.php?route=promocion&amp;plan=estandar" class="btn btn-secondary pricing-download" aria-label="Descargar promoción de Clínica Estándar">Descargar</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="plan-name">Clínica Mediana</td>
-                    <td>11 – 20</td>
-                    <td><span class="badge-status status-success">Ilimitados</span></td>
-                    <td>
-                        <a href="index.php?route=contacto&plan=Clinica%20Mediana&camas=20" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">$17,000.00</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="plan-name">Hospital</td>
-                    <td>21 – 35</td>
-                    <td><span class="badge-status status-success">Ilimitados</span></td>
-                   
-                    <td><a href="index.php?route=contacto&plan=Hospital" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">Cotizar</a></td>
-                </tr>
-                <tr>
-                    <td class="plan-name">Hospital Plus</td>
-                    <td>36 – 50</td>
-                    <td><span class="badge-status status-success">Ilimitados</span></td>
-                                       <td><a href="index.php?route=contacto&plan=Hospital%20Plus" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">Cotizar</a></td>
-                </tr>
-                <tr>
-                    <td class="plan-name">Corporativo</td>
-                    <td>Grupo de Hospitales</td>
-                    <td><span class="badge-status status-success">Ilimitados</span></td>
-                                       <td><a href="index.php?route=contacto&plan=Corporativo" class="btn btn-outline" style="padding: 4px 10px; font-size: 0.7rem; min-width: 90px;">Cotizar</a></td>
-                </tr>
-            </tbody>
-        </table>
+    <?php
+    $plans = [
+        ['name' => 'Clínica Básica', 'beds' => '1 – 5', 'contact' => 'Clinica Basica', 'price' => '$10,000.00', 'promotion' => 'basica'],
+        ['name' => 'Clínica Estándar', 'beds' => '6 – 10', 'contact' => 'Clinica Estandar', 'price' => '$13,000.00', 'promotion' => 'estandar', 'recommended' => true],
+        ['name' => 'Clínica Mediana', 'beds' => '11 – 20', 'contact' => 'Clinica Mediana', 'price' => '$17,000.00', 'contactBeds' => 20],
+        ['name' => 'Hospital', 'beds' => '21 – 35', 'contact' => 'Hospital'],
+        ['name' => 'Hospital Plus', 'beds' => '36 – 50', 'contact' => 'Hospital Plus'],
+        ['name' => 'Corporativo', 'beds' => 'Grupo de Hospitales', 'contact' => 'Corporativo'],
+    ];
+    ?>
+    <div class="container reveal">
+        <div class="table-container">
+            <table class="pricing-table" role="table" aria-label="Comparación de planes HistoMedic">
+                <thead role="rowgroup">
+                    <tr role="row">
+                        <th scope="col" role="columnheader">Plan</th>
+                        <th scope="col" role="columnheader">Camas</th>
+                        <th scope="col" role="columnheader">Usuarios</th>
+                        <th scope="col" role="columnheader">Mensualidad</th>
+                    </tr>
+                </thead>
+                <tbody role="rowgroup">
+                    <?php foreach ($plans as $plan): ?>
+                        <?php
+                        $contactParams = ['route' => 'contacto', 'plan' => $plan['contact']];
+                        if (isset($plan['contactBeds'])) {
+                            $contactParams['camas'] = $plan['contactBeds'];
+                        }
+                        $contactUrl = htmlspecialchars('index.php?' . http_build_query($contactParams, '', '&', PHP_QUERY_RFC3986), ENT_QUOTES, 'UTF-8');
+                        ?>
+                        <tr role="row"<?= !empty($plan['recommended']) ? ' class="plan-recommended"' : '' ?>>
+                            <th scope="row" role="rowheader" class="plan-name">
+                                <div class="pricing-plan-title">
+                                    <?= $plan['name'] ?>
+                                    <?php if (!empty($plan['recommended'])): ?>
+                                        <span class="badge-rec">Más Popular</span>
+                                    <?php endif; ?>
+                                </div>
+                            </th>
+                            <td role="cell" class="pricing-beds">
+                                <span class="pricing-mobile-label" aria-hidden="true">Camas</span>
+                                <?= $plan['beds'] ?>
+                            </td>
+                            <td role="cell" class="pricing-users">
+                                <span class="pricing-mobile-label" aria-hidden="true">Usuarios</span>
+                                <span class="pricing-unlimited"><i class="fa-solid fa-check" aria-hidden="true"></i> Ilimitados</span>
+                            </td>
+                            <td role="cell" class="pricing-actions">
+                                <?php if (isset($plan['price'])): ?>
+                                    <span class="pricing-mobile-label" aria-hidden="true">Mensualidad</span>
+                                <?php endif; ?>
+                                <div class="pricing-action-links">
+                                    <a href="<?= $contactUrl ?>" class="btn <?= isset($plan['price']) ? 'pricing-price' : 'pricing-quote' ?>"><?= $plan['price'] ?? 'Cotizar' ?></a>
+                                    <?php if (isset($plan['promotion'])): ?>
+                                        <a href="index.php?route=promocion&amp;plan=<?= $plan['promotion'] ?>" class="btn btn-secondary pricing-download" aria-label="Descargar promoción de <?= $plan['name'] ?>">
+                                            <i class="fa-solid fa-download" aria-hidden="true"></i> Descargar
+                                        </a>
+                                    <?php endif; ?>
+                                </div>
+                            </td>
+                        </tr>
+                    <?php endforeach; ?>
+                </tbody>
+            </table>
+        </div>
     </div>
 
     <div class="container text-center pricing-details-box max-w-800 reveal" style="margin-top: 40px;">
